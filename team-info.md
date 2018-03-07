@@ -1,6 +1,8 @@
-**Donut inc.
+**Donut inc.**
 
-Decision making policy: **
+**Decision making policy:**
+
+
 
 Voting. If on a tie, Discuss with PO or scrum master.
 
