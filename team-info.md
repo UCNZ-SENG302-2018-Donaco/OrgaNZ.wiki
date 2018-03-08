@@ -1,5 +1,7 @@
 **Donut inc.**
 
+![donor](/uploads/15cdc5eba606f3c936ff3cf4984bd7ba/donor.png)
+
 **Decision making policy:**
 
 
