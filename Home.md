@@ -7,7 +7,8 @@
 
 [Timetable](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
-[Jack Steel fact sheet](/uploads/3debcae259324d116ed376e1bdd4a845/jes143-seng302-student-fact-sheet.pdf)
+## Fact sheets
+[Jack Steel](/uploads/3debcae259324d116ed376e1bdd4a845/jes143-seng302-student-fact-sheet.pdf)
 
-[Dylan Carlyle fact sheet](/uploads/1dca1075bfcbdbd20c48ebf0d18e7aa0/seng302-student-fact-sheet__1_.docx)
+[Dylan Carlyle](/uploads/1dca1075bfcbdbd20c48ebf0d18e7aa0/seng302-student-fact-sheet__1_.docx)
 
