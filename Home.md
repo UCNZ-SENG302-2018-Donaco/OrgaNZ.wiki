@@ -14,4 +14,6 @@
 
 [Ollie Chick](/uploads/2e937477cd47cd839f04c4a37ac7364c/seng302-student-fact-sheet.docx)
 
+[Matthew Smit](Student fact sheet mjs351)
+
 [Jack Steel](/uploads/3debcae259324d116ed376e1bdd4a845/jes143-seng302-student-fact-sheet.pdf)
