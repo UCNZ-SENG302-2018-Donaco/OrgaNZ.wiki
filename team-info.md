@@ -2,16 +2,36 @@
 
 ![donor](/uploads/15cdc5eba606f3c936ff3cf4984bd7ba/donor.png)
 
-**Decision making policy:**
+## Decision making policy:
+
+* Decisions are made using a majority vote
+* If the vote is tied, or more information is required the Scrum Master or Product Owner can be contacted for input
+* The team is notified before discussions with the PO
 
 
+## Yellow card policy:
 
-Voting. If on a tie, Discuss with PO or scrum master.
+* A member can get a maximum of 3 yellow cards in 2 months
+* Date and reasons for issue will be documented in the wiki
+* If a third card is issued the team will decide if the issues need to be brought to the Scrum Master, tutors, or other faculty
 
-**Yellow card policy:**
+Yellow Card Infringements:
+* More than 30 minutes late to a standup (or retrospective/review) without notification or reasonable justification
+* Merging code into the dev branch that breaks it (doesn't build for whatever reason) - unless they are not to blame for the issues
+* Not completing a task that you committed to without good reason
 
-Two yellow cards per semester. 
-Infringements include being late to meetings (>30 mins), severe lack of communication with peers. Falling behind on work, or not letting people know that they're struggling with tasks. 
 
-If a third yellow card is given, a formal warning will be addressed and the lecturers and/or tutors will be notified about the situation, and will make a decision based upon the details given to them (in a documented form).
+## Stand-ups/Co-locating
+
+Rooms are booked for the following times:
+* Monday 9-11am - 243
+* Monday 1-3pm  - 325
+* Tuesday 1-3pm – 243
+* Thursdays 1-3pm – 243
+* Friday 1-3pm – 243
+
+### Standups
+
+* Monday 1pm
+* Thursday 1:30pm
 
