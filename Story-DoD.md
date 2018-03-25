@@ -14,10 +14,14 @@ Is as follows:
 Team-22's original:
 Definition of Done (DoD)
 
-deployed - all code has built and deployed successfully in a production environment
-smoke test - relevant functionality has been tested on using production data
-tagged - the final commit for the sprint must be tagged on GitLab with the format “sprint_X.Y”, where X is the sprint number and Y is the release number (for modifications before the deadline).
-review - product owner has reviewed the whole of the release
+* acceptance - all unit tests must pass
+* meets criteria - all acceptance criteria are met when manually tested
+* pushed to master - before a story is marked as done, it must be pushed to the master branch
+* regression - no added features break the current system
+* deployment - any relevant build or deployment script has been updated
+* pre-review - the product owner has reviewed and accepted the new functionality
+* document - end user documentation has been updated
+* final review - a sprint review has been held and all stakeholders have reviewed the functionality
 
 *page edited at 14:09, 07/03/2018*
 
