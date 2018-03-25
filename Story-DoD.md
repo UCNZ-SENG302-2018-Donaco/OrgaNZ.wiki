@@ -11,5 +11,13 @@ Is as follows:
 *  All stakeholders have reviewed the functionality at a sprint review.
 *  All tasks have passed the automated tests.
 
+Team-22's original:
+Definition of Done (DoD)
+
+deployed - all code has built and deployed successfully in a production environment
+smoke test - relevant functionality has been tested on using production data
+tagged - the final commit for the sprint must be tagged on GitLab with the format “sprint_X.Y”, where X is the sprint number and Y is the release number (for modifications before the deadline).
+review - product owner has reviewed the whole of the release
+
 *page edited at 14:09, 07/03/2018*
 
