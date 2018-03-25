@@ -8,6 +8,7 @@
 [Timetable](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Fact sheets
+[James Toohey](/uploads/d91ef71457ddb7a8d9049a4e60f18b45/seng302-student-fact-sheet.pdf)
 
 [Dylan Carlyle](/uploads/1dca1075bfcbdbd20c48ebf0d18e7aa0/seng302-student-fact-sheet__1_.docx)
 
