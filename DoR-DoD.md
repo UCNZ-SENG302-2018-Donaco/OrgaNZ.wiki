@@ -17,3 +17,11 @@
 * merge request - a merge request has been submitted by the pair that worked on the story.
 * pair review - the added functionality/code has been formally reviewed by another pair (examining code quality, functionality and testing). When reviewing, the reviewers should write down their notes on the merge request.
 * merged to dev - before a story is marked as done, the merge request must be accepted.
+
+**Sprint**
+
+*Definition of Done (DoR)*
+* deployed - all code has built and deployed successfully in a production environment
+* smoke test - relevant functionality has been tested on using production data
+* tagged - the final commit for the sprint must be tagged on GitLab with the format “sprint_X.Y”, where X is the sprint number and Y is the release number (for modifications before the deadline).
+* review - product owner has reviewed the whole of the release
