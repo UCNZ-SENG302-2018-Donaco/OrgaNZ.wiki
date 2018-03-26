@@ -1,12 +1,12 @@
-Definition of Ready (DoR)
+**Story**
+*Definition of Ready (DoR)*
 * estimated - must have been estimated in terms of story points and billable hours
 * criteria - must have unambiguous acceptance criteria that cover all use cases
 * ordered - must have been assigned a position within the backlog
 * documented - must have any additional resources attached, such as wireframes or mockups
 * achievable - must be able to be completed in one sprint, otherwise must be broken down
 
-Definition of Done (DoD)
-
+*Definition of Done (DoD)*
 * document - all new code is documented sufficiently (JavaDoc for classes and methods, excluding getters and setters).
 * acceptance - all unit tests must pass (including old ones).
 * meets criteria - all acceptance criteria have been manually tested.
