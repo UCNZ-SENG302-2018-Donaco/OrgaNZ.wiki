@@ -1,9 +1,7 @@
 
 [Team info](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/team-info)
 
-[Story DoD](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/Story-DoD)
-
-[Sprint DoD](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/sprint-dod)
+[Definitions of Done/Ready](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/DoR-DoD)
 
 Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | [Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
 
