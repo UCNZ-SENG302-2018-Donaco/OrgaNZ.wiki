@@ -1,11 +1,10 @@
 Team-22's original:
 Definition of Done (DoD)
 
-* acceptance - all unit tests must pass
-* meets criteria - all acceptance criteria are met when manually tested
-* pushed to dev - before a story is marked as done, it must be pushed to the development branch
+* document - all new code is documented sufficiently (JavaDoc for classes and methods, excluding getters and setters)
+* acceptance - all unit tests must pass (including old ones)
+* meets criteria - all acceptance criteria have been manually tested
 * regression - no added features break the current system
 * deployment - any relevant build or deployment script has been updated
-* pre-review - the product owner has reviewed and accepted the new functionality
-* document - end user documentation has been updated
-* final review - a sprint review has been held and all stakeholders have reviewed the functionality
+* pair review - the added functionality/code has been reviewed by another pair (examining code quality, functionality and testing).
+* pushed to dev - before a story is marked as done, it must be pushed to the development branch
