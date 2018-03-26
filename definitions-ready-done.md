@@ -1,4 +1,5 @@
 **Story**
+
 *Definition of Ready (DoR)*
 * estimated - must have been estimated in terms of story points and billable hours
 * criteria - must have unambiguous acceptance criteria that cover all use cases
