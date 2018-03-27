@@ -20,7 +20,7 @@
 
 **Sprint**
 
-*Definition of Done (DoR)*
+*Definition of Done (DoD)*
 * deployed - all code has built and deployed successfully in a production environment
 * smoke test - relevant functionality has been tested on using production data
 * tagged - the final commit for the sprint must be tagged on GitLab with the format “sprint_X.Y”, where X is the sprint number and Y is the release number (for modifications before the deadline).
