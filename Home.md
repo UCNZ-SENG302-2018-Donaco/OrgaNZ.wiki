@@ -10,7 +10,7 @@ Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybn
 
 [Dylan Carlyle](/uploads/1dca1075bfcbdbd20c48ebf0d18e7aa0/seng302-student-fact-sheet__1_.docx)
 
-[Ollie Chick](/uploads/2e937477cd47cd839f04c4a37ac7364c/seng302-student-fact-sheet.docx)
+[Ollie Chick](/uploads/2e06a9c2a87c9feb6da31400ee9f3dff/Student_fact_sheet.docx)
 
 [Matthew Smit](Student fact sheet mjs351)
 
