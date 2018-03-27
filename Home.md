@@ -15,3 +15,5 @@ Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybn
 [Matthew Smit](Student fact sheet mjs351)
 
 [Jack Steel](/uploads/3debcae259324d116ed376e1bdd4a845/jes143-seng302-student-fact-sheet.pdf)
+
+[Alex Tompkins](/uploads/08dcb9be32bd5aab103ca93d89379612/seng302_student_fact_sheet_ato47.pdf)
