@@ -23,15 +23,15 @@ Yellow Card Infringements:
 
 ## Stand-ups/Co-locating
 
-Rooms are booked for the following times:
-* Monday 9-11am - 243
-* Monday 1-3pm  - 325
+Rooms are booked for the following times in Erskine:
+* Monday 9-11am – 243
+* Monday 1-3pm – 325
 * Tuesday 1-3pm – 243
-* Thursdays 1-3pm – 243
+* Thursday 1-3pm – 243
 * Friday 1-3pm – 243
 
 ### Standups
 
-* Monday 1pm
-* Thursday 1:30pm
+* Monday 1pm – 325
+* Thursday 1:30pm – 243
 
