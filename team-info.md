@@ -1,4 +1,4 @@
-**Donut inc.**
+**Team 700 Human Harvest Inc.**
 
 ![donor](/uploads/15cdc5eba606f3c936ff3cf4984bd7ba/donor.png)
 
