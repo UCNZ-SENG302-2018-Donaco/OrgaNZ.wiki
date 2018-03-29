@@ -1,13 +1,13 @@
-**Story**
+# Story
 
-*Definition of Ready (DoR)*
+## Definition of Ready (DoR)
 * estimated - must have been estimated in terms of story points and billable hours
 * criteria - must have unambiguous acceptance criteria that cover all use cases
 * ordered - must have been assigned a position within the backlog
 * documented - must have any additional resources attached, such as wireframes or mockups
 * achievable - must be able to be completed in one sprint, otherwise must be broken down
 
-*Definition of Done (DoD)*
+## Definition of Done (DoD)
 * document - all new code is documented sufficiently (JavaDoc for classes and methods, excluding getters and setters).
 * acceptance - all unit tests must pass (including old ones).
 * meets criteria - all acceptance criteria have been manually tested.
@@ -18,9 +18,9 @@
 * pair review - the added functionality/code has been formally reviewed by another pair (examining code quality, functionality and testing). When reviewing, the reviewers should write down their notes on the merge request.
 * merged to dev - before a story is marked as done, the merge request must be accepted.
 
-**Sprint**
+# Sprint
 
-*Definition of Done (DoD)*
+## Definition of Done (DoD)
 * deployed - all code has built and deployed successfully in a production environment
 * smoke test - relevant functionality has been tested on using production data
 * tagged - the final commit for the sprint must be tagged on GitLab with the format “sprint_X.Y”, where X is the sprint number and Y is the release number (for modifications before the deadline).
