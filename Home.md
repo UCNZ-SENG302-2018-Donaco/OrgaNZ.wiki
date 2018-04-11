@@ -5,6 +5,8 @@
 
 Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | [Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
 
+[Wireframes](Wireframes)
+
 ## Fact sheets
 [James Toohey](/uploads/d91ef71457ddb7a8d9049a4e60f18b45/seng302-student-fact-sheet.pdf)
 
