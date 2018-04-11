@@ -19,3 +19,4 @@ Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybn
 [Alex Tompkins](/uploads/08dcb9be32bd5aab103ca93d89379612/seng302_student_fact_sheet_ato47.pdf)
 
 [Elizabeth Wilson](/uploads/36e0167d1646ada71c0f90c91f5c7b99/fact_sheet.pdf)
+[Thomas Kearsley](Student factsheet tke29)
