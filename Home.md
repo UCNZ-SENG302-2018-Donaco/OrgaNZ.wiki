@@ -1,18 +1,22 @@
+[[Team info]]
 
-[Team info](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/team-info)
+[[Definitions of ready and done]]
 
-[Definitions of Done/Ready](https://eng-git.canterbury.ac.nz/seng302-2018/team-21/wikis/DoR-DoD)
+[[Wireframes]]
 
-Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | [Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
+## Timetable
 
-[Wireframes](Wireframes)
+[Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
+[Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
 
 ## Fact sheets
-[James Toohey](/uploads/d91ef71457ddb7a8d9049a4e60f18b45/seng302-student-fact-sheet.pdf)
 
 [Dylan Carlyle](/uploads/1dca1075bfcbdbd20c48ebf0d18e7aa0/seng302-student-fact-sheet__1_.docx)
 
 [Ollie Chick](/uploads/2e06a9c2a87c9feb6da31400ee9f3dff/Student_fact_sheet.docx)
+
+[Thomas Kearsley](Student fact sheet tke29)
 
 [Matthew Smit](Student fact sheet mjs351)
 
@@ -20,6 +24,6 @@ Timetable: [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybn
 
 [Alex Tompkins](/uploads/08dcb9be32bd5aab103ca93d89379612/seng302_student_fact_sheet_ato47.pdf)
 
-[Elizabeth Wilson](/uploads/36e0167d1646ada71c0f90c91f5c7b99/fact_sheet.pdf)
+[James Toohey](/uploads/d91ef71457ddb7a8d9049a4e60f18b45/seng302-student-fact-sheet.pdf)
 
-[Thomas Kearsley](Student fact sheet tke29)
+[Elizabeth Wilson](/uploads/36e0167d1646ada71c0f90c91f5c7b99/fact_sheet.pdf)
