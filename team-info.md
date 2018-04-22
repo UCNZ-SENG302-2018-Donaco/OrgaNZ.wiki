@@ -20,18 +20,22 @@ Yellow Card Infringements:
 * Merging code into the dev branch that breaks it (doesn't build for whatever reason) - unless they are not to blame for the issues
 * Not completing a task that you committed to without good reason
 
-
 ## Stand-ups/Co-locating
 
 Rooms are booked for the following times in Erskine:
-* Monday 9-11am – 243
-* Monday 1-3pm – 325
-* Tuesday 1-3pm – 243
-* Thursday 1-3pm – 243
-* Friday 1-3pm – 243
+
+| Day      | Time     | Erskine room |
+| -------- | -------- | ------------ |
+| Monday   | 9–11 am  | 243          |
+| Monday   | 1–3 pm   | 325          |
+| Tuesday  | 1–3 pm   | 243          |
+| Wednesday| 1–3 pm   | 243          |
+| Thursday | 1–3 pm   | 243          |
+| Friday   | 1–3 pm   | 243          |
 
 ### Standups
 
-* Monday 1pm – 325
-* Thursday 1:30pm – 243
-
+| Day      | Time     | Erskine room |
+| -------- | -------- | ------------ |
+| Monday   | 1 pm     | 325          |
+| Thursday | 1:30 pm  | 243          |
