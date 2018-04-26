@@ -1,3 +1,7 @@
+# Task
+
+A task is marked as Ready when it has been completed, and Done at the bi-weekly standup.
+
 # Story
 
 ## Definition of Ready (DoR)
