@@ -2,14 +2,15 @@
 
 ## Client
 
-| Undo/Redo |
+| |
 -------------
-| Client details |
-| Donate organs |
-| **Request organs** |
-| Medications |
-| Medical history |
-| Command history |
+| Undo/Redo |
+| {+ Client details +} |
+| {+ Donate organs +} |
+| **{+ Request organs +}** |
+| {+ Medications +} |
+| {+ Medical history +} |
+| {+ Command history +} |
 | Save to file |
 | Load from file |
 | *Logout* |
@@ -21,12 +22,13 @@
 
 ## Clinician
 
-| Undo/Redo |
+|  |
 -------------
-| Clinician details |
-| Clients |
-| Transplant requests |
-| Command history |
+| Undo/Redo |
+| {+Clinician details +} |
+| {+Clients +} |
+| {+Transplant requests +} |
+| {+Command history +} |
 | Save to file |
 | Load from file |
 | Logout|
