@@ -10,7 +10,7 @@
 | **{+ Request organs +}** |
 | {+ Medications +} |
 | {+ Medical history +} |
-| {+ Command history +} |
+| {+ Action history +} |
 | Save to file |
 | Load from file |
 | *Logout* |
@@ -28,7 +28,7 @@
 | {+Clinician details +} |
 | {+Clients +} |
 | {+Transplant requests +} |
-| {+Command history +} |
+| {+Action history +} |
 | Save to file |
 | Load from file |
 | Logout|
