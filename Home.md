@@ -4,6 +4,8 @@
 
 [[Wireframes]]
 
+[[Design]]
+
 ## Timetable
 
 [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
