@@ -33,6 +33,15 @@ Rooms are booked for the following times in Erskine:
 | Thursday | 1–3 pm   | 243          |
 | Friday   | 1–3 pm   | 243          |
 
+### Pre-review meetings
+
+These occur on the last day of each sprint.
+
+| Day      | Time        | Erskine room |
+| -------- | ----------- | ------------ |
+| Friday   | 9 am – 1 pm | 243          |
+
+
 ### Standups
 
 | Day      | Time     | Erskine room |
