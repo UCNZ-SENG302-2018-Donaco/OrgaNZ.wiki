@@ -7,7 +7,7 @@
 | Undo/Redo |
 | {+ Client details +} |
 | {+ Donate organs +} |
-| **{+ Request organs +}** |
+| {+ Request organs +} |
 | {+ Medications +} |
 | {+ Medical history +} |
 | {+ Action history +} |
@@ -17,7 +17,7 @@
 
 | Key |
 -------
-| **Clinician only** |
+| **Clinician only** (not used) |
 | *Client only* |
 
 ## Clinician
