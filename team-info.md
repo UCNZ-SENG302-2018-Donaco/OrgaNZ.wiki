@@ -35,11 +35,11 @@ Rooms are booked for the following times in Erskine:
 
 ### Pre-review meetings
 
-These occur on the last day of each sprint.
+These occur on the last day of each sprint (4 May, 25 May).
 
 | Day      | Time        | Erskine room |
 | -------- | ----------- | ------------ |
-| Friday   | 9 am – 1 pm | 243          |
+| Friday   | 11 am – 1 pm | 243          |
 
 
 ### Standups
