@@ -8,6 +8,9 @@
 
 ## Timetable
 
+[[Section in team info|Team info#stand-upsco-locating]]
+/team-info#stand-upsco-locating
+
 [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 [Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
