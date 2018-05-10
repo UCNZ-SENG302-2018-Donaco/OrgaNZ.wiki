@@ -40,6 +40,8 @@
 | {+Clinician details +} |
 | {+Clients +} |
 | {+Transplant requests +} |
+| {+ Create administrator +} |
+| {+ Create clincian +} |
 | {+Action history +} |
 | Save to file |
 | Load from file |
