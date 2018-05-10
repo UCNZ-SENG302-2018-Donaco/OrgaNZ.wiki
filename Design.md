@@ -17,10 +17,22 @@
 
 | Key |
 -------
-| **Clinician only** (not used) |
 | *Client only* |
 
 ## Clinician
+
+|  |
+-------------
+| Undo/Redo |
+| {+Clinician details +} |
+| {+Clients +} |
+| {+Transplant requests +} |
+| {+Action history +} |
+| Save to file |
+| Load from file |
+| Logout|
+
+## Administrator
 
 |  |
 -------------
