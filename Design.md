@@ -13,11 +13,10 @@
 | {+ Action history +} |
 | Save to file |
 | Load from file |
-| *Logout* |
+| Logout |
 
-| Key |
--------
-| *Client only* |
+`Logout` is only visible when logged in as a client.
+`Request organs` is only visible when logged in as staff, or as the client and there is at least one organ requested.
 
 ## Clinician
 
