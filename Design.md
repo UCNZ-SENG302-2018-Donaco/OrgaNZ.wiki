@@ -46,3 +46,7 @@
 | Load from file |
 | Logout|
 
+
+#Database
+## ER Diagram
+![Initial ER Diagram](/uploads/a1c7edd4835fd14af6a10db6c5dba5eb/Untitled.png)
