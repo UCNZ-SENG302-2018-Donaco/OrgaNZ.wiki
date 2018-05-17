@@ -13,3 +13,8 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 
 # Story 26: Donor procedures
 ![IMG_20180424_131051](/uploads/1db0e16ad4a43d677164b9d79a8837a1/IMG_20180424_131051.jpg)
+
+# Story Admin/Clinician GUI Re-Engineered
+![IMG_20180517_205715](/uploads/c59b9ef6394c74246d20b72819abfd0d/IMG_20180517_205715.jpg)
+
+![IMG_20180517_205705](/uploads/4040bf50e033d9a817fe0ba2f05ce310/IMG_20180517_205705.jpg)
