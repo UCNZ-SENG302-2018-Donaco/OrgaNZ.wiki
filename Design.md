@@ -34,6 +34,7 @@ Key:
 ### Administration
 * History **A**
 * Command line **A**
+* Refresh medications cache **A**
 
 # Sidebar
 
