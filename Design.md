@@ -1,9 +1,9 @@
 # Menu bar
 
 Key: 
-* A: Administrator
-* C: Clinician
-* V: Client view (as a staff member)
+* **A**: Administrator
+* **C**: Clinician
+* **V**: Client view (as a staff member)
 
 ### File 
 * Save **A**
