@@ -1,34 +1,39 @@
 # Menu bar
 
+Key: 
+* A: Administrator
+* C: Clinician
+* V: Client view (as a staff member)
+
 ### File 
-* Save
-* Load
-* Log out
+* Save **A**
+* Load **A**
+* Log out **AC**
 
 ### Clients
-* Search clients
-* Client profile
+* Search clients **AC**
+* Client profile **V**
 
 ### Organs
-* Donate organs
-* Request organs
+* Donate organs **V**
+* Request organs **V**
 
 ### Medical details
-* Medications
-* Medical history
-* Procedures
+* Medications **V**
+* Medical history **V**
+* Procedures **V**
 
 ### Staff
-* Staff list
-* Create clinician
-* Create administrator
+* Staff list **A**
+* Create clinician **A**
+* Create administrator **A**
 
 ### Transplants
-* Transplants
+* Transplants **AC**
 
 ### Administration
-* History
-* Command line
+* History **A**
+* Command line **A**
 
 # Sidebar
 
