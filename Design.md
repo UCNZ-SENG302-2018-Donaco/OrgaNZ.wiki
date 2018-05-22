@@ -1,3 +1,37 @@
+# Menu bar
+
+Note: words in  *italics* are only shown in the menu bar, not in the title bar or header.
+
+### File 
+* Save
+* Load
+* Log out
+
+### Clients
+* Search clients
+* Client profile
+
+### Organs
+* Donate organs
+* Request organs
+
+### Medical details
+* Medications
+* Medical history
+* Procedures
+
+### Staff
+* Staff list
+* Create clinician
+* Create administrator
+
+### Transplants
+* Transplants
+
+### Administration
+* History
+* Command line
+
 # Sidebar
 
 ## Client
