@@ -10,6 +10,10 @@ Key:
 * Load **A**
 * Log out **AC**
 
+### Edit
+* Undo **ACV**
+* Redo **ACV**
+
 ### Clients
 * Search clients **AC**
 * Client profile **V**
