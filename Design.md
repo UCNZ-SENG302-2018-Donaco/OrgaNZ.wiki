@@ -1,7 +1,5 @@
 # Menu bar
 
-Note: words in  *italics* are only shown in the menu bar, not in the title bar or header.
-
 ### File 
 * Save
 * Load
