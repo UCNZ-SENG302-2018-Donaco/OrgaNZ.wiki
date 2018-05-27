@@ -92,3 +92,9 @@ Key:
 #Database
 ## ER Diagram
 ![Initial ER Diagram](/uploads/a1c7edd4835fd14af6a10db6c5dba5eb/Untitled.png)
+
+#Modifications to AC's
+Story 47: AC 3
+Changed from hours/minutes to possibly use a larger unit.
+This is due to certain organs expiring after 10 years, which is a large number in hours.
+Instead we will use years if longer then one year, months if longer then 2 months, days if longer then 7 days, otherwise hours:minutes.
