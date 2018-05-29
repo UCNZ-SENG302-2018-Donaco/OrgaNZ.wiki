@@ -65,7 +65,7 @@ Rooms are booked for the following times in Erskine:
 
 ### Pre-review meetings
 
-These occur on the last day of each sprint (4 May, 25 May).
+These occur on the last day of each sprint (27 July, 17 August).
 
 | Day      | Time        | Erskine room |
 | -------- | ----------- | ------------ |
