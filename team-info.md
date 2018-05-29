@@ -20,7 +20,7 @@ Yellow Card Infringements:
 * Merging code into the dev branch that breaks it (doesn't build for whatever reason) - unless they are not to blame for the issues
 * Not completing a task that you committed to without good reason
 
-## Meetings/co-locating
+## Meetings/co-locating (semester 1)
 
 Rooms are booked for the following times in Erskine:
 
@@ -48,3 +48,33 @@ These occur on the last day of each sprint (4 May, 25 May).
 | -------- | -------- | ------------ |
 | Monday   | 1 pm     | **233**      |
 | Thursday | 1:30 pm  | 243          |
+
+
+## Meetings/co-locating (semester 2)
+
+Rooms are booked for the following times in Erskine:
+
+| Day      | Time     | Erskine room |
+| -------- | -------- | ------------ |
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
+
+### Pre-review meetings
+
+These occur on the last day of each sprint (4 May, 25 May).
+
+| Day      | Time        | Erskine room |
+| -------- | ----------- | ------------ |
+|TBD|TBD|TBD|
+
+
+### Standups
+
+| Day      | Time     | Erskine room |
+| -------- | -------- | ------------ |
+|TBD|TBD|TBD|
+|TBD|TBD|TBD|
