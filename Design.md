@@ -89,12 +89,88 @@ Key:
 | Logout|
 
 
-#Database
+# Database
 ## ER Diagram
 ![Initial ER Diagram](/uploads/a1c7edd4835fd14af6a10db6c5dba5eb/Untitled.png)
 
-#Modifications to AC's
+# Modifications to ACs
 Story 47: AC 3
 Changed from hours/minutes to possibly use a larger unit.
 This is due to certain organs expiring after 10 years, which is a large number in hours.
 Instead we will use years if longer then one year, months if longer then 2 months, days if longer then 7 days, otherwise hours:minutes.
+
+# Valid files to import
+
+This section details what makes a file valid to import.
+
+## Valid JSON
+
+* Must have a list of clients.
+* Each client must have: 
+  * a positive, non-zero integer UID
+  * a non-empty first name
+  * a non-empty last name
+  * a middle name
+  * a preferred name
+  * a gender, from those specified in `Gender`
+  * a height
+  * a weight
+  * a valid date of birth (ie not after today), including:
+    * year
+    * month
+    * day
+  * a created timestamp, including:
+    * date, which is made up of:
+      * year
+      * month
+      * day
+    * time, which is made up of:
+      * hour
+      * minute
+      * second
+      * nano
+  * a list of organs donating
+  * a list of transplant requests
+  * a list of medication history
+  * a list of procedures
+  * a list of updates (update log)
+
+E.g.:
+```
+[
+  {
+    "uid": 3590,
+    "firstName": "test",
+    "lastName": "test",
+    "middleName": "",
+    "preferredName": "",
+    "gender": "UNSPECIFIED",
+    "height": 0.0,
+    "weight": 0.0,
+    "dateOfBirth": {
+      "year": 2018,
+      "month": 5,
+      "day": 1
+    },
+    "createdTimestamp": {
+      "date": {
+        "year": 2018,
+        "month": 5,
+        "day": 31
+      },
+      "time": {
+        "hour": 12,
+        "minute": 19,
+        "second": 8,
+        "nano": 0
+      }
+    },
+    "organsDonating": [],
+    "transplantRequests": [],
+    "medicationHistory": [],
+    "illnessHistory": [],
+    "procedures": [],
+    "updateLog": []
+  }
+]
+```
