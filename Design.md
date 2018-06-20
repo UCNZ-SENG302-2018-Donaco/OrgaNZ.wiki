@@ -105,36 +105,40 @@ This section details what makes a file valid to import.
 
 ## Valid JSON
 
-* Must have a list of clients.
-* Each client must have: 
-  * a positive, non-zero integer UID
-  * a non-empty first name
-  * a non-empty last name
-  * a valid date of birth (ie not after today), including:
-    * year
-    * month
-    * day
-* Each client can optionally also have:
-  * a middle name
-  * a preferred name
-  * a gender, from those specified in `Gender`
-  * a height
-  * a weight
-  * a created timestamp, including:
+Must have a list of clients.
+
+Each client must have: 
+
+* a positive, non-zero integer UID
+* a non-empty first name
+* a non-empty last name
+* a valid date of birth (ie not after today), including:
+  * year
+  * month
+  * day
+
+Each client can optionally also have:
+
+* a middle name
+* a preferred name
+* a gender, from those specified in `Gender`
+* a height
+* a weight
+* a created timestamp, including:
     * date, which is made up of:
       * year
       * month
       * day
     * time, which is made up of:
-      * hour
+     * hour
       * minute
       * second
       * nano
-  * a list of organs donating
-  * a list of transplant requests
-  * a list of medication history
-  * a list of procedures
-  * a list of updates (update log)
+* a list of organs donating
+* a list of transplant requests
+* a list of medication history
+* a list of procedures
+* a list of updates (update log)
 
 E.g.:
 ```
