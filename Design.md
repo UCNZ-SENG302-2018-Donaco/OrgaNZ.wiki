@@ -110,15 +110,16 @@ This section details what makes a file valid to import.
   * a positive, non-zero integer UID
   * a non-empty first name
   * a non-empty last name
+  * a valid date of birth (ie not after today), including:
+    * year
+    * month
+    * day
+* Each client can optionally also have:
   * a middle name
   * a preferred name
   * a gender, from those specified in `Gender`
   * a height
   * a weight
-  * a valid date of birth (ie not after today), including:
-    * year
-    * month
-    * day
   * a created timestamp, including:
     * date, which is made up of:
       * year
@@ -136,6 +137,21 @@ This section details what makes a file valid to import.
   * a list of updates (update log)
 
 E.g.:
+```
+[
+  {
+    "uid": 1,
+    "firstName": "test",
+    "lastName": "test",
+    "dateOfBirth": {
+      "year": 2018,
+      "month": 5,
+      "day": 1
+    }
+  }
+]
+```
+
 ```
 [
   {
