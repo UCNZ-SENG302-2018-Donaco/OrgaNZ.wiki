@@ -123,7 +123,7 @@ Each client can optionally also have:
 * a preferred name
 * an address
 * a region, from those specified in `Region`
-* a blood type, from those specified in 'Blood Type`
+* a blood type, from those specified in `Blood Type`
 * a gender, from those specified in `Gender`
 * a gender identity, from those specified in `Gender`
 * a height
