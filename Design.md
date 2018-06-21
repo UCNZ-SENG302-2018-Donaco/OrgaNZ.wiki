@@ -142,7 +142,7 @@ Each client can optionally also have:
       * minute
       * second
       * nano
-* a last modified timestamp (ie before now but after the creation timestamp, including:
+* a valid last modified timestamp (ie before now but after the creation timestamp), including:
     * date, which is made up of:
       * year
       * month
