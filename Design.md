@@ -126,8 +126,8 @@ Each client can optionally also have:
 * a blood type, from those specified in `Blood Type`
 * a gender, from those specified in `Gender`
 * a gender identity, from those specified in `Gender`
-* a height
-* a weight
+* a height, which must be at least 0
+* a weight, which must be at least 0
 * a valid date of death (ie not after today), including:
   * year
   * month
