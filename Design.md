@@ -121,10 +121,28 @@ Each client can optionally also have:
 
 * a middle name
 * a preferred name
+* an address
+* a region, from those specified in `Region`
+* a blood type, from those specified in 'Blood Type`
 * a gender, from those specified in `Gender`
+* a gender identity, from those specified in `Gender`
 * a height
 * a weight
-* a creation timestamp and last modified timestamp, including:
+* a valid date of death (ie not after today), including:
+  * year
+  * month
+  * day
+* a valid creation timestamp (ie before now), including:
+    * date, which is made up of:
+      * year
+      * month
+      * day
+    * time, which is made up of:
+     * hour
+      * minute
+      * second
+      * nano
+* a last modified timestamp (ie before now but after the creation timestamp, including:
     * date, which is made up of:
       * year
       * month
@@ -164,25 +182,47 @@ E.g.:
     "lastName": "test",
     "middleName": "",
     "preferredName": "",
-    "gender": "UNSPECIFIED",
-    "height": 0.0,
-    "weight": 0.0,
+    "currentAddress": "1 example st",
+    "region": "MARLBOROUGH",
+    "gender": "MALE",
+    "bloodType": "A_NEG",
+    "genderIdentity": "FEMALE",
+    "height": 56.0,
+    "weight": 56.0,
     "dateOfBirth": {
       "year": 2018,
-      "month": 5,
-      "day": 1
+      "month": 6,
+      "day": 7
+    },
+    "dateOfDeath": {
+      "year": 2018,
+      "month": 6,
+      "day": 13
     },
     "createdTimestamp": {
       "date": {
         "year": 2018,
-        "month": 5,
-        "day": 31
+        "month": 6,
+        "day": 21
       },
       "time": {
-        "hour": 12,
-        "minute": 19,
-        "second": 8,
-        "nano": 0
+        "hour": 16,
+        "minute": 27,
+        "second": 39,
+        "nano": 683000000
+      }
+    },
+    "modifiedTimestamp": {
+      "date": {
+        "year": 2018,
+        "month": 6,
+        "day": 21
+      },
+      "time": {
+        "hour": 16,
+        "minute": 28,
+        "second": 4,
+        "nano": 730000000
       }
     },
     "organsDonating": [],
