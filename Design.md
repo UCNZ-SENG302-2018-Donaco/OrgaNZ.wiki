@@ -124,7 +124,7 @@ Each client can optionally also have:
 * a gender, from those specified in `Gender`
 * a height
 * a weight
-* a created timestamp, including:
+* a creation timestamp and last modified timestamp, including:
     * date, which is made up of:
       * year
       * month
