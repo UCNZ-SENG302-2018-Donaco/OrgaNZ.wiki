@@ -8,7 +8,7 @@
 
 ## Timetable
 
-[[Section in team info|Team info#stand-upsco-locating]]
+[[Section in team info|Team info#meetingsco-locating-semester-2]]
 
 [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
