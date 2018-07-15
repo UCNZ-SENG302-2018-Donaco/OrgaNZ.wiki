@@ -56,25 +56,24 @@ Rooms are booked for the following times in Erskine:
 
 | Day      | Time     | Erskine room |
 | -------- | -------- | ------------ |
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
+| Tuesday  | 1–3 pm   | 243          |
+| Wednesday| 1–3 pm   | 243          |
+| Thursday | 1–3 pm   | 243          |
+| Friday (W1, 3-4, 6-9)  | 1–3 pm   | 243     |
+| Friday (W2, 5, 10)     | 11am–1pm | **132** |
 
 ### Pre-review meetings
 
-These occur on the last day of each sprint (27 July, 17 August).
+These occur on the last day of each sprint (27 July, 17 August, 5 October).
 
 | Day      | Time        | Erskine room |
 | -------- | ----------- | ------------ |
-|TBD|TBD|TBD|
+| Friday   | 11am–1pm    | **132**      |
 
 
 ### Standups
 
 | Day      | Time     | Erskine room |
 | -------- | -------- | ------------ |
-|TBD|TBD|TBD|
-|TBD|TBD|TBD|
+| Tuesday  | 1 pm     | 243          |
+| Friday   | 1 pm     | 243          |
