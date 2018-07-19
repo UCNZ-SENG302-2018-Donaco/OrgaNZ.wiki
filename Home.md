@@ -1,5 +1,9 @@
 [[Team info]]
 
+[[Admin information for app]]
+
+[[Action items]]
+
 [[Definitions of ready and done]]
 
 [[Wireframes]]
