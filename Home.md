@@ -1,6 +1,6 @@
 [[Team info]]
 
-[[Admin information for app]]
+[[Default login details|Admin information for app]]
 
 [[Action items]]
 
