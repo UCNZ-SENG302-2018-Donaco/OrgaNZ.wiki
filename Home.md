@@ -10,6 +10,8 @@
 
 [[Design]]
 
+[[Yellow cards]]
+
 ## Timetable
 
 [[Section in team info|Team info#meetingsco-locating-semester-2]]
