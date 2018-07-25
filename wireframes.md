@@ -18,3 +18,6 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 ![IMG_20180517_205715](/uploads/c59b9ef6394c74246d20b72819abfd0d/IMG_20180517_205715.jpg)
 ![IMG_20180517_205705](/uploads/e33617c92e66b51778b286ea6f23676a/IMG_20180517_205705.jpg)
 ![IMG_20180517_205705_-_Copy](/uploads/1b706734f5860c935551ba6be389e9ed/IMG_20180517_205705_-_Copy.jpg)
+
+# Story 42 Profile Photos
+![image](/uploads/793f1395077e45593d81acc8b93b9918/image.jpg)
