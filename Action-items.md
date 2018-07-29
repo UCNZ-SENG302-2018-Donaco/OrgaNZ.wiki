@@ -52,4 +52,3 @@
 * 2 merge reviews per person.
 * Attend 2 co-locating sessions per week.
 * Each Friday, we will create a new tagged release (a shippable product).
-* *(Suggestion)* Each team member resolves 1 issue (bug/improvement) per week.
