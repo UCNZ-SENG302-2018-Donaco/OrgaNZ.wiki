@@ -45,11 +45,11 @@
 * Any big architectural changes should be discussed following each stand-up.
 * Every task must contain tests before moving on.
 * Every server-side endpoint should contain cucumber tests for valid and invalid data.
-* (Replace) Define a maximum cut-off for stories by the end of ***sprint planning 2***.
+* *(Replace)* Define a maximum cut-off for stories by the end of ***sprint planning 2***.
 * Always pick up the highest-priority task first (one in the earliest story).
 * Must provide a concrete reason for why a task is still "in progress" from the last stand-up.
 * Do team outing 2.0.
 * 2 merge reviews per person.
 * Attend 2 co-locating sessions per week.
 * Each Friday, we will create a new tagged release (a shippable product).
-* (Suggestion) Each team member resolves 1 issue (bug/improvement) per week.
+* *(Suggestion)* Each team member resolves 1 issue (bug/improvement) per week.
