@@ -39,3 +39,17 @@
 * They should not be pending for more than two stand-ups or else anyone can review them straight away
 * Have at least one team outing per sprint
 * Have one dev from the story branch "on call" for when merge reviews are taking place
+
+## Sprint 6
+
+* Any big architectural changes should be discussed following each stand-up.
+* Every task must contain tests before moving on.
+* Every server-side endpoint should contain cucumber tests for valid and invalid data.
+* (Replace) Define a maximum cut-off for stories by the end of ***sprint planning 2***.
+* Always pick up the highest-priority task first (one in the earliest story).
+* Must provide a concrete reason for why a task is still "in progress" from the last stand-up.
+* Do team outing 2.0.
+* 2 merge reviews per person.
+* Attend 2 co-locating sessions per week.
+* Each Friday, we will create a new tagged release (a shippable product).
+* (Suggestion) Each team member resolves 1 issue (bug/improvement) per week.
