@@ -22,6 +22,12 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 # Story 42 Profile Photos
 ![image](/uploads/793f1395077e45593d81acc8b93b9918/image.jpg)
 
+# Story 45 Death details
+
+![JPEG_20180724_211813](/uploads/b008cc6044cebe2c59d3ac33b0694ba9/JPEG_20180724_211813.jpg)
+
+![JPEG_20180724_211827](/uploads/6769cdfa0a521b8de463b480d4b79681/JPEG_20180724_211827.jpg)
+
 # Story 48 Manually overriding the organ expiry
 
 ![IMG_20180803_115411](/uploads/c550f31c0814e55e19c42104923cea98/IMG_20180803_115411.jpg)
