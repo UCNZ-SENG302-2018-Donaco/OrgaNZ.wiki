@@ -28,6 +28,10 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 
 ![JPEG_20180724_211827](/uploads/6769cdfa0a521b8de463b480d4b79681/JPEG_20180724_211827.jpg)
 
+# Story 47 Table of currently available organs
+![Capture](/uploads/9adc49b75788e2394bf75d6905a36c1c/Capture.PNG)
+![s47_progress_bar_wireframe](/uploads/c76f0e7be4cff1c8e85cf3768414dd00/s47_progress_bar_wireframe.png)
+
 # Story 48 Manually overriding the organ expiry
 
 ![IMG_20180803_115411](/uploads/c550f31c0814e55e19c42104923cea98/IMG_20180803_115411.jpg)
