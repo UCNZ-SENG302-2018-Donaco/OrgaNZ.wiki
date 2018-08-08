@@ -22,35 +22,6 @@ See https://docs.google.com/spreadsheets/d/1Rgw7eie9dOPN1lAgmsOQTdaYc4-Y_eJOLgse
 `Logout` is only visible when logged in as a client.
 `Request organs` is only visible when logged in as staff, or as the client and there is at least one organ requested.
 
-## Clinician
-
-|  |
--------------
-| Undo/Redo |
-| {+Clinician details +} |
-| {+Clients +} |
-| {+Transplant requests +} |
-| {+Action history +} |
-| Save to file |
-| Load from file |
-| Logout|
-
-## Administrator
-
-|  |
--------------
-| Undo/Redo |
-| {+Clinician details +} |
-| {+Clients +} |
-| {+Transplant requests +} |
-| {+ Create administrator +} |
-| {+ Create clincian +} |
-| {+Action history +} |
-| Save to file |
-| Load from file |
-| Logout|
-
-
 # Database
 ## ER Diagram
 ![Initial ER Diagram](/uploads/a1c7edd4835fd14af6a10db6c5dba5eb/Untitled.png)
