@@ -1,44 +1,6 @@
 # Menu bar
 
-Key: 
-* **A**: Administrator
-* **C**: Clinician
-* **V**: Client view (as a staff member)
-
-### File 
-* Save **A**
-* Load **A**
-* Log out **AC**
-
-### Edit
-* Undo **ACV**
-* Redo **ACV**
-
-### Clients
-* Search clients **AC**
-* Client profile **V**
-
-### Organs
-* Donate organs **V**
-* Request organs **V**
-
-### Medical details
-* Medications **V**
-* Medical history **V**
-* Procedures **V**
-
-### Staff
-* Staff list **A**
-* Create clinician **A**
-* Create administrator **A**
-
-### Transplants
-* Transplants **AC**
-
-### Administration
-* History **A**
-* Command line **A**
-* Refresh medications cache **A**
+See https://docs.google.com/spreadsheets/d/1Rgw7eie9dOPN1lAgmsOQTdaYc4-Y_eJOLgse2oASSi4/edit?usp=sharing
 
 # Sidebar
 
