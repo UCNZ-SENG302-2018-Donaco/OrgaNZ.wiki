@@ -2,7 +2,7 @@
 
 Username: `0`
 
-Password: `admin`
+Password: `clinician`
 
 ## Default admin login
 
