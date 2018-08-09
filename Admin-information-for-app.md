@@ -1,11 +1,11 @@
 ## Default clinician login
 
-Username: `0`
+Staff ID: `0`
 
 Password: `clinician`
 
 ## Default admin login
 
-Username: `admin`
+Staff ID: `admin`
 
 Password: (empty)
