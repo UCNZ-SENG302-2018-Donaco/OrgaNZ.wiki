@@ -42,4 +42,4 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 
 # Story 49: Available organs table: filtering
 
-https://media.discordapp.net/attachments/442811412331364362/477300722912985088/JPEG_20180810_142234.jpg?width=313&height=418
+![JPEG_20180810_142234](/uploads/51306156a05f9cbdd4ab0089f909ecfd/JPEG_20180810_142234.jpg)
