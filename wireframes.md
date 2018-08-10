@@ -39,3 +39,7 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 ![IMG_20180803_115411](/uploads/c550f31c0814e55e19c42104923cea98/IMG_20180803_115411.jpg)
 
 ![IMG_20180808_184208](/uploads/99cdafea3006d66f425568960c135834/IMG_20180808_184208.jpg)
+
+# Story 49: Available organs table: filtering
+
+https://media.discordapp.net/attachments/442811412331364362/477300722912985088/JPEG_20180810_142234.jpg?width=313&height=418
