@@ -45,4 +45,4 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 ![JPEG_20180810_142234](/uploads/51306156a05f9cbdd4ab0089f909ecfd/JPEG_20180810_142234.jpg)
 
 # Story 50: Potential matches list 1 
-{{image.png}}
+![image](/uploads/0477a97b26c44d493f582525636cd49f/image.png)
