@@ -18,8 +18,8 @@ A task is marked as Ready when it has been completed, and Done at the bi-weekly 
 * regression - no added features break the current system.
 * deployment - any relevant build or deployment script has been updated.
 * pulled from dev - the most recent commits in dev must be present in the story branch.
-* merge request - a merge request has been submitted by the pair that worked on the story.
-* pair review - the added functionality/code has been formally reviewed by another pair (examining code quality, functionality and testing). When reviewing, the reviewers should write down their notes on the merge request.
+* merge request - a merge request has been submitted by the people that worked on the story.
+* pair review - the added functionality/code has been formally reviewed by a pair (examining code quality, functionality and testing). When reviewing, the reviewers should write down their notes on the merge request.
 * merged to dev - before a story is marked as done, the merge request must be accepted.
 
 # Sprint
