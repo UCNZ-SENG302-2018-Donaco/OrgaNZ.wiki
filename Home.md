@@ -12,7 +12,7 @@
 
 [[Yellow cards]]
 
-[[Manual tests]](manual-tests)
+[Manual tests]
 
 ## Timetable
 
