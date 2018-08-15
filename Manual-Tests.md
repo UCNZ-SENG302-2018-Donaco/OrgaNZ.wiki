@@ -105,6 +105,21 @@ A client profile should be able to be created from when being logged in as a cli
 - [ ] After creating the client, the client's profile is opened in a new window.
 - [ ] I am not logged out of the clinician profile.
 
+### 2.3) View/Edit Medications 
+Open a Client and click Medications -> View Medications. Add Valium to clients medications by typing it in the search bar and clicking 'Add Medication'. API should suggest options.
+View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move Xanax to past medication.
+
+##### Results
+- [ ] Auto-complete should provide option for Valium and Xanax
+- [ ] Medication should go into 'Current Medications' tab
+- [ ] Medication should say 'stated using:' followed by today's date
+- [ ] Active ingredients for Xanax should say Alprazolam
+- [ ] Active ingredients for Valium should say Diazepam
+- [ ] Interactions between Xanax and Valium should display large list
+- [ ] Once moved into Past Medications, medication should say 'stopped using: ' followed 
+      by today's date.
+
+
 
 ### 2.4) Transplant Requests
 
