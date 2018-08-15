@@ -13,7 +13,7 @@ Log back out.
 Click on the log in button and log into the account you have just created. 
 
 ##### Result
-1). You are now be redirected to the view/edit client page where you can set any other attributes such as gender, region, and height, for example.
+[ ] You are now be redirected to the view/edit client page where you can set any other attributes such as gender, region, and height, for example.
 
 2). You can see, but can't edit the date of death details.
 
