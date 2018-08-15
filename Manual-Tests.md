@@ -139,9 +139,12 @@ All actions performed should be displayed in the history page.
 
 
 ### 3.2) Updating Settings (Changing Allowed Countries)
+An admin should be able to set allowed countries from the settings pags
 
 ##### Results
-- [ ] 
+- [ ] The default allowed country should be set to NZ
+- [ ] When allowed countries are updated, this change is reflected in the countries that clients may choose from on their profile page
+- [ ] A clinician should not be able to edit the allowed countries
 
 
 ### 3.3) Creating Clinicians
