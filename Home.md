@@ -4,6 +4,8 @@
 
 [[Action items]]
 
+[[Manual tests]]
+
 [[Definitions of ready and done]]
 
 [[Wireframes]]
@@ -12,7 +14,6 @@
 
 [[Yellow cards]]
 
-[[Manual tests]]
 
 ## Timetable
 
