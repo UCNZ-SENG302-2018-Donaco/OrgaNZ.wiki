@@ -145,13 +145,15 @@ All actions performed should be displayed in the history page.
 ### 3.1) Logging Into The Admin
 
 ##### Results
-- [ ] 
+- [ ] The admin should be logged into their personal administrator account.
+- [ ] Logging out of the admin should return to the landing page. Any other windows should also close
 
 
 ### 3.2) Loading Clients
 
 ##### Results
-- [ ] 
+- [ ] An Admin is able to upload a file of clients in either a .csv or .json file format
+- [ ] If an incorrectly formatted file is uploaded, appropriate error alerts are shown
 
 
 ### 3.3) Updating Settings (Changing Allowed Countries)
@@ -166,13 +168,17 @@ An admin should be able to set allowed countries from the settings pags
 ### 3.4) Creating Clinicians
 
 ##### Results
-- [ ] 
+- [ ] An administrator should be able to create a clinician, with correct details filled in.
+- [ ] The Administrator should also be able to delete this clinician
+- [ ] Any other administrators should have access to view/edit the clinician's details
 
 
 ### 3.5) Creating Admins
 
 ##### Results
-- [ ] 
+- [ ] An administrator should be able to create an admin, with correct details filled in.
+- [ ] The Administrator should also be able to delete this administrator, unless it is the default admin
+
 
 
 ### 3.6) Viewing The Staff List Page
@@ -187,13 +193,14 @@ When looking at the staff list page, all existing admins can be viewed. Trying t
 ### 3.7) Viewing History
 
 ##### Results
-- [ ] 
+- [ ] The administrator has access to viewing the History
 
 
 ### 3.8) Using The CLI
 
 ##### Results
-- [ ] 
+- [ ] The Admin can type in commands and execute actions, such as simple SQL queries
+- [ ] Any commands that are executed in the CLI should be viewable in the GUI
 
 
 ## 4) Touch screen
