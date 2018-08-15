@@ -33,17 +33,17 @@ Run AC1. Click on the "Register Organs" button on the left sidebar. You will now
 ### 1.3) Medications
 
 ##### Results
-- [ ]
+- [ ] .
 
 ### 1.4) Medical History
 
 ##### Results
-- [ ]
+- [ ] .
 
 ### 1.5) Procedures
 
 ##### Results
-- [ ]
+- [ ] .
 
 ### 1.5) Action History
 Visiting the action history should display all the actions you have previously performed
