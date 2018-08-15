@@ -4,6 +4,11 @@
 | Date Run      | Tests Run     | Result | Testers |
 |---------------|---------------|--------|---------|
 |               |               |        |         |
+|               |               |        |         |
+|               |               |        |         |
+|               |               |        |         |
+|               |               |        |         |
+|               |               |        |         |
 
 ## 1) Client Profile
 
@@ -114,7 +119,59 @@ A client profile should be able to be created from when being logged in as a cli
 
 
 ### 2.6) History
-All 
+All actions performed should be displayed in the history page.
+##### Results
+- [ ] Every action performed in the prior tests should appear in this table.
+
+
+## 3) Admin Profile
+
+### 3.1) Logging Into The Admin
+
 ##### Results
 - [ ] 
 
+
+### 3.1) Loading Clients
+
+##### Results
+- [ ] 
+
+
+### 3.2) Updating Settings (Changing Allowed Countries)
+
+##### Results
+- [ ] 
+
+
+### 3.3) Creating Clinicians
+
+##### Results
+- [ ] 
+
+
+### 3.4) Creating Admins
+
+##### Results
+- [ ] 
+
+
+### 3.5) Viewing The Staff List Page
+When looking at the staff list page, all existing admins can be viewed. Trying to delete the default admin (Staff Id 0) should not be allowed.
+##### Results
+- [ ] Both the default clinician and the newly created clinician should be shown in the table.
+- [ ] Double clicking on either clinician should bring up their details in the same window.
+- [ ] Trying to delete the default clinician shows an error message. 
+
+
+
+### 3.6) Viewing History
+
+##### Results
+- [ ] 
+
+
+### 3.7) Using The CLI
+
+##### Results
+- [ ] 
