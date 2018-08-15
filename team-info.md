@@ -1,7 +1,6 @@
 **Team 700 Human Harvest Inc.**
 
-![donor](/uploads/15cdc5eba606f3c936ff3cf4984bd7ba/donor.png)
-
+![ORGANZ](/uploads/aa0996125ee57a65f6db44f06e51d034/ORGANZ.png)
 ## Decision making policy:
 
 * Decisions are made using a majority vote
