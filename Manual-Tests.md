@@ -148,13 +148,13 @@ All actions performed should be displayed in the history page.
 - [ ] 
 
 
-### 3.1) Loading Clients
+### 3.2) Loading Clients
 
 ##### Results
 - [ ] 
 
 
-### 3.2) Updating Settings (Changing Allowed Countries)
+### 3.3) Updating Settings (Changing Allowed Countries)
 An admin should be able to set allowed countries from the settings pags
 
 ##### Results
@@ -163,19 +163,19 @@ An admin should be able to set allowed countries from the settings pags
 - [ ] A clinician should not be able to edit the allowed countries
 
 
-### 3.3) Creating Clinicians
+### 3.4) Creating Clinicians
 
 ##### Results
 - [ ] 
 
 
-### 3.4) Creating Admins
+### 3.5) Creating Admins
 
 ##### Results
 - [ ] 
 
 
-### 3.5) Viewing The Staff List Page
+### 3.6) Viewing The Staff List Page
 When looking at the staff list page, all existing admins can be viewed. Trying to delete the default admin (Staff Id 0) should not be allowed.
 ##### Results
 - [ ] Both the default clinician and the newly created clinician should be shown in the table.
@@ -184,13 +184,13 @@ When looking at the staff list page, all existing admins can be viewed. Trying t
 
 
 
-### 3.6) Viewing History
+### 3.7) Viewing History
 
 ##### Results
 - [ ] 
 
 
-### 3.7) Using The CLI
+### 3.8) Using The CLI
 
 ##### Results
 - [ ] 
