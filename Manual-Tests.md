@@ -12,39 +12,109 @@ On the landing page, click on the button labeled "Sign up". Fill in the required
 Log back out.
 Click on the log in button and log into the account you have just created. 
 
-##### Result
+##### Results
 - [ ] You are now be redirected to the view/edit client page where you can set any other attributes such as gender, region, and height, for example.
 
-2). You can see, but can't edit the date of death details.
+- [ ] You can see, but can't edit the date of death details.
 
 ### 1.2) Donating organs
 Run AC1. Click on the "Register Organs" button on the left sidebar. You will now be redirected to register/deregister organs panel. To register an organ, select the checkbox so it shows a "tick" and the program will automatically register the organ that you selected. To deregister, un-tick the organs check box. The program will automatically deregister the organ that you un-ticked. Click apply changed after ticking boxes.
 
-##### Result
-1). If you click off and back on this page, the previously checked boxes remain checked.
+##### Results
+- [ ] If you click off and back on this page, the previously checked boxes remain checked.
 
-2). Unchecking boxes should also have these boxes now unchecked.
+- [ ] Unchecking boxes should also have these boxes now unchecked.
 
 ### 1.3) Medications
 
-##### Result
+##### Results
+- [ ]
 
 ### 1.4) Medical History
 
-##### Result
+##### Results
+- [ ]
 
 ### 1.5) Procedures
 
-##### Result
+##### Results
+- [ ]
 
 ### 1.5) Action History
 Visiting the action history should display all the actions you have previously performed
 
-##### Result
-1). All actions performed should be visible and informatively displayed in the action history table.
+##### Results
+- [ ] All actions performed should be visible and informatively displayed in the action history table.
+
+### 1.6) Image uploading
+Clicking on add photo from the view client page should allow you to upload a png photo.
+##### Results
+- [ ] The image ratio is preserved
+- [ ] The image displays straight after uploading it
+- [ ] The image is deleted straight away
 
 ## 2) Clinician Profile
 
-### 2.1) Procedures
+### 2.1) Logging into/Viewing a Clinician
+Click on the staff login button and use the details
 
-##### Result
+```
+Staff Id = 0
+password = clinician
+```
+
+Update the middle name to "test" and apply these changes
+UNDO the action.
+REDO the action 
+
+##### Results
+- [ ] The initial details are updated
+- [ ] The default details are shown again once the UNDO button is pressed.
+- [ ] The changed details are shown once the REDO button is pressed.
+
+### 2.2) Searching/Filtering Client Profiles
+Clicking on the Filters button should bring down a range of various filters. Sliding the age bar should narrow down the clients.
+
+Clicking and choosing results from each combo-box/check-combo-box should also narrow the clients.
+
+Searching for clients should also show appropriate clients names
+##### Results
+- [ ] All Filtering should be executed and show a result within a reasonable time.
+- [ ] Criteria matching the filters are shown from each filter used.
+
+### 2.3) Viewing Client Profiles
+Double clicking on a clients profile from the search clients page should open up their profile.
+Editing their details and saving them should act in the same way as for a client.
+
+>  **Add things for medical history, medication etc.**
+
+##### Results
+- [ ] The Date of death details **are editable**
+- [ ] Clients details can be edited and saved.
+- [ ] The client's name double clicked on shows that clients details.
+
+### 2.3) Creating Client Profiles
+A client profile should be able to be created from when being logged in as a clinician. Valid details entered should create the profile.
+
+##### Results
+- [ ] After creating the client, the client's profile is opened in a new window.
+- [ ] I am not logged out of the clinician profile.
+
+
+### 2.4) Transplant Requests
+
+##### Results
+- [ ] 
+
+
+### 2.5) Organs To Donate
+
+##### Results
+- [ ] 
+
+
+### 2.6) History
+All 
+##### Results
+- [ ] 
+
