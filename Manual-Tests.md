@@ -178,3 +178,51 @@ When looking at the staff list page, all existing admins can be viewed. Trying t
 
 ##### Results
 - [ ] 
+
+
+## 4) Touch screen
+All these tests must be performed on a Windows touch screen. Some require multiple users and a touch screen that has support for at least four concurrent inputs.
+These critera are designed around a large screen multi user touch interface, but can be tested using a smaller interface.
+
+### 4.1) Basic input
+A user must be able to make basic inputs by tapping that have the same result as a mouse.
+##### Results
+- [ ] After starting the touch screen application, I can click the buttons and move to the Client login page
+- [ ] I can tap on a Client and then the login button, and am logged in to the view client page
+- [ ] I am able to use the simple single option select dropdowns
+
+### 4.2) On screen keyboard
+A user must be able to input into text fields using an on screen keyboard.
+##### Results
+- [ ] When on a page containing a text box, when I tap on the touch input box, an on screen keyboard appears
+- [ ] When tapping on the on screen keyboard, the respective inputs appear in the text box that was selected
+- [ ] When I click off the text box, the keyboard disappears
+
+### 4.3) Translate, rotate, resize
+A user must be able to use multi touch to modify the window.
+##### Results
+- [ ] When tap and holding on an empty portion of a window, when the finger is dragged the window follows the finger
+- [ ] When one finger is already held on a window, holding a second allows you to rotate and resize the window as expected
+
+### 4.4) Alerts
+Alerts should not block all user interfaces.
+##### Results
+- [ ] From the login as staff screen, click login without entering a valid username. An alert should be shown.
+- [ ] The alert shown should not block other users inputs
+
+### 4.5) Multi user inputs
+Multiple users should be able to engage with the interface at one time.
+This test requires a touch screen capable of at least four concurrent inputs.
+To begin, open two Client windows while logged in as a staff member.
+##### Results
+- [ ] Both users can simultaneously drag windows using one finger each on a seperate screen.
+- [ ] As a user, when I open a sub menu such as a dropdown combo box, when the other user taps within their window it does not close my dropdown
+- [ ] As two users, we can use seperate on screen keyboards for different text boxes at the same time
+
+### 4.6) Quality of use
+As a user, we want a reliable and expected experience, including things like resize limits and not allowing windows to be thrown off screen
+##### Results
+- [ ] When moving a window, it cannot be dragged or thrown all the way off screen. There is a limit that it cannot pass
+- [ ] When closing a single window, it does not close all windows or the entire application
+- [ ] When viewing a window, it is possible to clone the window such that the same view is recreated to pass to another user
+- [ ] As a user, it is possible to easily pass the window to another user located somewhere else on the screen
