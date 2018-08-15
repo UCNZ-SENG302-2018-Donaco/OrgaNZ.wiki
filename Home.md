@@ -12,6 +12,8 @@
 
 [[Yellow cards]]
 
+[[Manual tests]]
+
 ## Timetable
 
 [[Section in team info|Team info#meetingsco-locating-semester-2]]
