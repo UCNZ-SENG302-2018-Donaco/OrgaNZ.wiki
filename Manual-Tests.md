@@ -52,7 +52,7 @@ Visiting the action history should display all the actions you have previously p
 - [ ] All actions performed should be visible and informatively displayed in the action history table.
 
 ### 1.6) Image uploading
-Clicking on add photo from the view client page should allow you to upload a png photo.
+Clicking on add photo from the view client page should allow you to upload a png photo. After clicking 'OK' on the dialog box, click the 'Delete' button to delete the image.
 ##### Results
 - [ ] The image ratio is preserved
 - [ ] The image displays straight after uploading it
