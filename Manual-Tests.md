@@ -129,14 +129,19 @@ View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move
 ### 2.4) Transplant Requests
 
 ##### Results
-- [ ] 
+- [ ] Clinicians can view the transplant requests
+- [ ] Clinicians can filter the transplant requests table by regions, organs or a collection of both and multiple entities.
+- [ ] When double-clicking on a row, a new window should open up and display the viewed client
+- [ ] The clinician can also sort the table by alphabetical order in any column (e.g organs from a-z or z-a)
 
 
 ### 2.5) Organs To Donate
 
 ##### Results
-- [ ] 
-
+- [ ] The clinician is able to view the organs to donate table
+- [ ] Clinicians can filter the organs to donate table by regions, organs or a collection of both and with multiple entities.
+- [ ] When double-clicking on a row, a new window should open up and display the viewed client
+- [ ] The clinician can also sort the table by alphabetical order in any column (e.g organs from a-z or z-a)
 
 ### 2.6) History
 All actions performed should be displayed in the history page.
