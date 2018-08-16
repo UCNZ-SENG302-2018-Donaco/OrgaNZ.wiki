@@ -4,7 +4,7 @@
 | Date Run      | Tests Run     | Result | Testers | Links                           |
 |---------------|---------------|--------|---------|---------------------------------|
 | 15/8/18       | 19            |15/19   |tke29    |[Tom's Test Run Google Doc](https://docs.google.com/document/d/1UJSY_LdnAo5Lerqy0-Ne6AkWW7H4_z8Goyq1USJfulk/edit?usp=sharing)       
-|16/08/18       | 18 (3.1 - 3.8)            |17/18   |dca87    |  [Dylan Manual Test 16/08] (https://docs.google.com/document/d/1tVWljzO-ANNS8lk2kfwsUFA162LTsKql3A4d0Mx_aII/edit)       |       |
+|16/08/18       | 18 (3.1 - 3.8)            |17/18   |dca87    |  [Dylan Manual Test 16/08] (https://docs.google.com/document/d/1tVWljzO-ANNS8lk2kfwsUFA162LTsKql3A4d0Mx_aII/edit?usp=sharing)       |       |
 |               |               |        |         |       |
 |               |               |        |         |       |
 |               |               |        |         |       |
