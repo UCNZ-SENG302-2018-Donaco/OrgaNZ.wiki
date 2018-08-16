@@ -34,17 +34,21 @@ Run AC1. Click on the "Register Organs" button on the left sidebar. You will now
 ### 1.3) Medications
 
 ##### Results
-- [ ] .
+- [ ] Clients are able to view their medications
+- [ ] Clients can view drug interactions and active ingredients
+- [ ] Clients cannot add, edit or delete the medications.
 
 ### 1.4) Medical History
 
 ##### Results
-- [ ] .
+- [ ] Clients can view their medical history, for both current and past illnesses
+- [ ] Clients cannot edit their medical history
 
 ### 1.5) Procedures
 
 ##### Results
-- [ ] .
+- [ ] Clients can view their past and pending procedures
+- [ ] Clients cannot edit any information about their procedures
 
 ### 1.5) Action History
 Visiting the action history should display all the actions you have previously performed
