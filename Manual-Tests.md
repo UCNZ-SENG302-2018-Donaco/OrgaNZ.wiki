@@ -11,6 +11,8 @@
 |               |               |        |         |       |
 
 
+#Instructions for Manual Testers
+
 ## 1) Client Profile
 
 ### 1.1) Creating/Logging into a Client
