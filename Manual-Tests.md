@@ -13,6 +13,13 @@
 
 # Instructions for Manual Testers
 
+## Testers Must:
+
+- Run tests from an appropriate branch, preferably the development branch or either recently pulled from the development branch
+- If a tester is confused whether a test passes or not,refer to the acceptance criteria
+- Run tests with an unbiased opinion. If possible, the testers should not have worked on the branch previously. If so, they must communicate with other testers to ensure an unbiased test proceeds on tasks that they have worked on.
+- If any bugs arise, or any criteria fails when testing, the testers must communicate with the team and log an issue immediately.
+
 ## 1) Client Profile
 
 ### 1.1) Creating/Logging into a Client
