@@ -1,3 +1,23 @@
+## Sprint 7
+
+* When you are working on the project on campus, make a post in the meetings channel of Discord.
+* At the first stand-up of each week, each team member should say how many hours they expect to do that week.
+* Do two team outings/events before the showcase.
+* Set deadlines for each story to be fully completed by the end of sprint planning 2.
+* Tag a release every Friday.
+* Implementation freeze by the final Tuesday stand-up.
+* Manual tests must be included for each story before marking it as done.
+* All manual tests must be run before each tagged release.
+* Revisit and revise the DoD and DoR by the end of sprint planning.
+* Review DoD and DoR for each story whe doing the merge review.
+* Continue twice weekly stand-ups during holidays.
+* A summary of each holiday stand-up will be posted to the discord.
+* Create more custom Discord emojis.
+* Carry out a focus group interview by the end of the first week of term 4.
+* Have a meeting with Miguel to demo the current product and plan by Friday 24th Sep.
+
+
+
 ## Sprint 6
 
 * Any big architectural changes should be discussed following each stand-up.
