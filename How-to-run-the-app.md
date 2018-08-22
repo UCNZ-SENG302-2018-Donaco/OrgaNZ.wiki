@@ -4,7 +4,7 @@ To run the app:
 
 1. Open a terminal in the directory.
 2. Enter the command appropriate for your operating system: 
-* Windows: `java -cp "organz-client-{version}.jar;libTUIO.jar;tuiofx-all-0.10.4.jar"`
-* Linux/OSX: `java -cp "organz-client-{version}.jar:libTUIO.jar:tuiofx-all-0.10.4.jar"`
+ *  Windows: `java -cp "organz-client-{version}.jar;libTUIO.jar;tuiofx-all-0.10.4.jar"`
+ * Linux/OSX: `java -cp "organz-client-{version}.jar:libTUIO.jar:tuiofx-all-0.10.4.jar"`
 
 The login details are provided at [Admin information for app](Admin information for app) for admins and clinicians. Clients can log in without a password (just by selecting one from a list).
