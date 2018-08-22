@@ -14,7 +14,7 @@
 * A summary of each holiday stand-up will be posted to the discord.
 * Create more custom Discord emojis.
 * Carry out a focus group interview by the end of the first week of term 4.
-* Have a meeting with Miguel to demo the current product and plan by Friday 24th Sep.
+* Have a meeting with Miguel to demo the current product and plan by Friday 24th August.
 
 
 
