@@ -1,1 +1,3 @@
 To run the app, ...
+
+The login details are provided at [[Admin information for app]] for admins and clinicians. Clients can log in without a password (just by selecting one from a list).
