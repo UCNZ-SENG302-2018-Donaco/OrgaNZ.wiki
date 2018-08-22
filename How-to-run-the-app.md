@@ -6,7 +6,7 @@ To run the app:
 2. Enter the command appropriate for your operating system: 
  *  Windows: `java -cp "organz-client-{version}.jar;libTUIO.jar;tuiofx-all-0.10.4.jar" com.humanharvest.organz.AppUI`
  * Linux/OSX: `java -cp "organz-client-{version}.jar:libTUIO.jar:tuiofx-all-0.10.4.jar" com.humanharvest.organz.AppUI`
-4. The app will run by default in desktop mode. To run it in touch mode, add an additional argument `--ui=touch` on the end of the command.
+4. The app will run by default in desktop mode. To run it in multi-touch mode, add an additional argument `--ui=touch` on the end of the command.
 5. The app will by default connect to our docker server hosted at `http://csse-s302g7.canterbury.ac.nz:8080/`. To instead connect to a server hosted on the local machine, add an additional argument `--host=localhost:8080` on the end of the command.
 
 The login details are provided at [Admin information for app](Admin information for app) for admins and clinicians. Clients can log in without a password (just by selecting one from a list).
