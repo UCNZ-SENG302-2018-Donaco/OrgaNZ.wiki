@@ -49,6 +49,8 @@ These occur on the last day of each sprint (27 July, 17 August, 5 October).
 | Tuesday  | 1 pm     | 243          |
 | Friday   | 1 pm     | 243          |
 
+Holiday standups are at 1 pm on Mondays and Thursdays.
+
 ## Meetings/co-locating (semester 1)
 
 Rooms are booked for the following times in Erskine:
