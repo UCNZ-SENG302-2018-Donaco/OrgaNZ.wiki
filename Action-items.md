@@ -9,7 +9,7 @@
 * Manual tests must be included for each story before marking it as done.
 * All manual tests must be run before each tagged release.
 * Revisit and revise the DoD and DoR by the end of sprint planning.
-* Review DoD and DoR for each story whe doing the merge review.
+* Review DoD and DoR for each story when doing the merge review.
 * Continue twice weekly stand-ups during holidays.
 * A summary of each holiday stand-up will be posted to the discord.
 * Create more custom Discord emojis.
