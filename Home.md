@@ -1,23 +1,24 @@
 **[[How to run the app]]**
 
-[[Team info]]
-
 [[Default login details for app|Admin information for app]]
 
-[[Action items]]
-
 [[Manual tests]]
-
-[[Definitions of ready and done]]
 
 [[Wireframes]]
 
 [[Design]]
 
+## Administration
+
+[[Team info]]
+
+[[Action items]]
+
 [[Yellow cards]]
 
+[[Definitions of ready and done]]
 
-## Timetable
+### Timetable
 
 [[Section in team info|Team info#meetingsco-locating-semester-2]]
 
