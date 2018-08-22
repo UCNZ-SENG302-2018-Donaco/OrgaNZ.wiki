@@ -1,6 +1,6 @@
 To run the app:
 
-1. Place [libTUIO.jar](https://eng-git.canterbury.ac.nz/seng302-2018/team-700/blob/master/lib/libTUIO.jar) and [tuiofx-all-0.10.4.jar](https://eng-git.canterbury.ac.nz/seng302-2018/team-700/blob/development/lib/tuiofx-all-0.10.4.jar) into a directory alongside `organz-client-{version}.jar`.
+1. Place [libTUIO.jar](https://eng-git.canterbury.ac.nz/seng302-2018/team-700/blob/master/lib/libTUIO.jar) and [tuiofx-all-0.10.4.jar](https://eng-git.canterbury.ac.nz/seng302-2018/team-700/blob/master/lib/tuiofx-all-0.10.4.jar) into a directory alongside `organz-client-{version}.jar`.
 
 1. Open a terminal in the directory.
 2. Enter the command appropriate for your operating system: 
