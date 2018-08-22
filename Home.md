@@ -1,3 +1,5 @@
+**[[How to run the app]]**
+
 [[Team info]]
 
 [[Default login details for app|Admin information for app]]
