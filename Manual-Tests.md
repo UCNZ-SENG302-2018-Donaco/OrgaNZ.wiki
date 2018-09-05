@@ -157,6 +157,16 @@ All actions performed should be displayed in the history page.
 ##### Results
 - [ ] Every action performed in the prior tests should appear in this table.
 
+### 2.7) Procedures
+Ensure the test client has at least one completed but unresolved transplant procedure
+- [ ] When viewing the procedures page, the expected procedures are shown
+- [ ] When no procedure is selected, the resolve transplant and delete buttons are disabled
+- [ ] When any entry is selected, the delete button is enabled
+- [ ] When a standard procedure is selected, the resolve transplant button is disabled
+- [ ] When a pending transplant procedure is selected, the button is disabled
+- [ ] When a past uncompleted transplant procedure is selected, the button is enabled
+- [ ] Clicking this button resolves the transplant, and the button is now disabled
+
 
 ## 3) Admin Profile
 
