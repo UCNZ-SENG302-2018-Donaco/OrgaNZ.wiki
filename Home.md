@@ -8,7 +8,7 @@
 
 [[Design]]
 
-[SonarQube](http://csse-s302g7.canterbury.ac.nz:9000/dashboard?id=com.humanharvest.organz%3Aorganz)
+[SonarQube](http://csse-s302g7.canterbury.ac.nz:80/dashboard?id=com.humanharvest.organz%3Aorganz)
 
 ## Administration
 
