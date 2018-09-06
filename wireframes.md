@@ -46,3 +46,6 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 
 # Story 50: Potential matches list 1 
 ![image](/uploads/0477a97b26c44d493f582525636cd49f/image.png)
+
+# Spider Web Wireframe
+![image0](/uploads/21d6c88b82be3fb2d5c93bffb4f176aa/image0.jpg)
