@@ -231,6 +231,16 @@ When looking at the staff list page, all existing admins can be viewed. Trying t
 - [ ] Any commands that are executed in the CLI should be viewable in the GUI
 
 
+### 3.9) Updating Transplant Programs
+On the configuration page, an admin should be able to set which organs may be transplanted at each of the currently registered hospitals. 
+
+#### Results
+- [ ] The admin can view a hospitals organs program by navigating the configurations page and clicking on one of the hospitals under "Transplant Programs"
+- [ ] Transplant programs for multiple hospitals can be updated, and this is applied when the "Apply" button is clicked (check by reloading the page)
+
+
+
+
 ## 4) Touch screen
 All these tests must be performed on a Windows touch screen. Some require multiple users and a touch screen that has support for at least four concurrent inputs.
 These critera are designed around a large screen multi user touch interface, but can be tested using a smaller interface.
