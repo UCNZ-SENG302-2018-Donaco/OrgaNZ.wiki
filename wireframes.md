@@ -53,5 +53,11 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 # New Touch UI prototype 1
 Clinician initially logged in
 ![New_Mockup_1](/uploads/9738777b10d0e39f55f3481e8a35e0d0/New_Mockup_1.png)
-Clinician Viewing a Client
+Clinician viewing a Client
 ![New_Mockup_2](/uploads/9d0db24da78186eb99e443a288479706/New_Mockup_2.png)
+
+# New Touch UI prototype 2
+Clinician initially logged in
+![New_Mockup_1](/uploads/0b5a79fe9993fc548192bd81bef0bd57/New_Mockup_1.png)
+Clinician viewing a Client
+![New_Mockup_2](/uploads/0250468233be6be3da9cd1dc613c697c/New_Mockup_2.png)
