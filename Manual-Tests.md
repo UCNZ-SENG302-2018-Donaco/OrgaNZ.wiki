@@ -242,8 +242,8 @@ On the configuration page, an admin should be able to set which organs may be tr
 On a deceased donating client, set a hospital. On a receiving client (with matching blood type and relevant age) set a different hospital.
 
 #### Results
-- [] Overview should show travel time from receiver to donor.
-- [] Travel time should be based off speed of helicopter.
+- [ ] Overview should show travel time from receiver to donor.
+- [ ] Travel time should be based off speed of helicopter.
 
 
 
