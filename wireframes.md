@@ -61,3 +61,9 @@ Clinician initially logged in
 ![New_Mockup_1](/uploads/0b5a79fe9993fc548192bd81bef0bd57/New_Mockup_1.png)
 Clinician viewing a Client
 ![New_Mockup_2](/uploads/0250468233be6be3da9cd1dc613c697c/New_Mockup_2.png)
+
+# New Touch UI prototype 3
+Clinician initially logged in
+![New_Mockup_1_2](/uploads/509f6221c66e3d56365eb893ef16ee00/New_Mockup_1_2.png)
+Clinician viewing a client
+![New_Mockup_2_2](/uploads/908b94ee1c7069d2412bd9e282f04ef8/New_Mockup_2_2.png)
