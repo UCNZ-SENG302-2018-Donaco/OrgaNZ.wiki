@@ -238,6 +238,13 @@ On the configuration page, an admin should be able to set which organs may be tr
 - [ ] The admin can view a hospitals organs program by navigating the configurations page and clicking on one of the hospitals under "Transplant Programs"
 - [ ] Transplant programs for multiple hospitals can be updated, and this is applied when the "Apply" button is clicked (check by reloading the page)
 
+### 3.91) Distance between Receiver and Donor
+On a deceased donating client, set a hospital. On a receiving client (with matching blood type and relevant age) set a different hospital.
+
+#### Results
+- [] Overview should show travel time from receiver to donor.
+- [] Travel time should be based off speed of helicopter.
+
 
 
 
