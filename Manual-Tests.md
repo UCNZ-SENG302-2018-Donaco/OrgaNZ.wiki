@@ -256,20 +256,20 @@ These critera are designed around a large screen multi user touch interface, but
 A user must be able to make basic inputs by tapping that have the same result as a mouse.
 ##### Results
 - [ ] After starting the touch screen application, I can click the buttons and move to the Client login page
-- [ ] I can tap on a Client and then the login button, and am logged in to the view client page
+- [ ] I can tap on a Client and then the login button and am logged in to the view client page
 - [ ] I am able to use the simple single option select dropdowns
 
-### 4.2) On screen keyboard
-A user must be able to input into text fields using an on screen keyboard.
+### 4.2) On-screen keyboard
+A user must be able to input into text fields using an on-screen keyboard.
 ##### Results
-- [ ] When on a page containing a text box, when I tap on the touch input box, an on screen keyboard appears
-- [ ] When tapping on the on screen keyboard, the respective inputs appear in the text box that was selected
+- [ ] When on a page containing a text box, when I tap on the touch input box, an on-screen keyboard appears
+- [ ] When tapping on the on-screen keyboard, the respective inputs appear in the text box that was selected
 - [ ] When I click off the text box, the keyboard disappears
 
 ### 4.3) Translate, rotate, resize
-A user must be able to use multi touch to modify the window.
+A user must be able to use multi-touch to modify the window.
 ##### Results
-- [ ] When tap and holding on an empty portion of a window, when the finger is dragged the window follows the finger
+- [ ] When tap and holding on an empty portion of a window, when the finger has dragged the window follows the finger
 - [ ] When one finger is already held on a window, holding a second allows you to rotate and resize the window as expected
 
 ### 4.4) Alerts
@@ -278,14 +278,14 @@ Alerts should not block all user interfaces.
 - [ ] From the login as staff screen, click login without entering a valid username. An alert should be shown.
 - [ ] The alert shown should not block other users inputs
 
-### 4.5) Multi user inputs
+### 4.5) Multi-user inputs
 Multiple users should be able to engage with the interface at one time.
 This test requires a touch screen capable of at least four concurrent inputs.
 To begin, open two Client windows while logged in as a staff member.
 ##### Results
-- [ ] Both users can simultaneously drag windows using one finger each on a seperate screen.
-- [ ] As a user, when I open a sub menu such as a dropdown combo box, when the other user taps within their window it does not close my dropdown
-- [ ] As two users, we can use seperate on screen keyboards for different text boxes at the same time
+- [ ] Both users can simultaneously drag windows using one finger each on a separate screen.
+- [ ] As a user, when I open a submenu such as a drop-down combo box when the other user taps within their window it does not close my dropdown
+- [ ] As two users, we can use separate on-screen keyboards for different text boxes at the same time
 
 ### 4.6) Quality of use
 As a user, we want a reliable and expected experience, including things like resize limits and not allowing windows to be thrown off screen
@@ -294,3 +294,7 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ] When closing a single window, it does not close all windows or the entire application
 - [ ] When viewing a window, it is possible to clone the window such that the same view is recreated to pass to another user
 - [ ] As a user, it is possible to easily pass the window to another user located somewhere else on the screen
+
+### 4.7) Spiderweb
+- [ ] When tapping on a receiver profile, their details are then displayed in a new window.
+
