@@ -243,7 +243,23 @@ On a deceased donating client, set a hospital. On a receiving client (with match
 
 #### Results
 - [ ] Overview should show travel time from receiver to donor.
-- [ ] Travel time should be based off speed of helicopter.
+- [ ] Travel time should be based on the speed of the helicopter.
+
+## Story 57 - Hospitals
+
+### Settings page
+
+Log in as an admin, and open the Settings page.
+
+You should see a list of hospitals, and be able to set transplant programs (by clicking Apply).
+
+Double-clicking on a hospital should bring up its address and coordinates.
+
+### Client profile
+
+Log in as a clincian, and open any client's profile.
+
+You should be able to change their hospital (by clicking Apply).
 
 
 
