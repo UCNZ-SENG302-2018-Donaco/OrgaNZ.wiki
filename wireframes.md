@@ -49,6 +49,8 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 
 # Spider Web Wireframe
 ![image0](/uploads/21d6c88b82be3fb2d5c93bffb4f176aa/image0.jpg)
+
+## Potential recipiants container
 ![potential-recipiants-touch-wireframe](/uploads/164f609bbd878da8612d962f5568b4a2/potential-recipiants-touch-wireframe.jpg)
 
 # New Touch UI prototype 1
