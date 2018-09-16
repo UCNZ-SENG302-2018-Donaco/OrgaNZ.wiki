@@ -17,7 +17,7 @@
 
 - Run tests from an appropriate branch, preferably the development branch or either recently pulled from the development branch
 - If a tester is confused whether a test passes or not, they must refer to the acceptance criteria first and then discuss with the developer about the confusion.
-- Run tests with an unbiased opinion. If possible, the testers should not have worked on the branch previously. If so, they must communicate with other testers to ensure an unbiased test proceeds on tasks that they have worked on.
+- Run tests with an unbiased opinion. If possible, the testers should not have worked oe then displayed in a new window.n the branch previously. If so, they must communicate with other testers to ensure an unbiased test proceeds on tasks that they have worked on.
 - If any bugs arise, or any criteria fails when testing, the testers must communicate with the team and log an issue immediately.
 
 ## 1) Client Profile
@@ -313,4 +313,15 @@ As a user, we want a reliable and expected experience, including things like res
 
 ### 4.7) Spiderweb
 - [ ] When tapping on a receiver profile, their details are then displayed in a new window.
+- [ ] Deceased donor should be centered in the middle of the spiderweb and be immovable.
+- [ ] Overview of Deceased donor's details should be shown including age and current hospital.
+- [ ] When tapping on the deceased donor, it will open their profile.
+- [ ] All of donor's organs are shown on the spiderweb with colored lines connecting them to the deceased donor's information.
+- [ ] Lines should be colored from red to green based on the time left on the organ till expiry.
+- [ ] Organs should also have appropriate text stating how long is left until the organ has till expiry.
+- [ ] When a organ is clicked on, a carousel should appear showing a collection of available donors
+- [ ] User should be able to drag a non-expired organ onto a potential recipient to trigger a transplant request.
+- [ ] User should not see any carousel if the organ is already transplanted or organ is expired.
+- [ ] Once the user has dragged the organ over, there should be a dialog confirmation box.
+  
 
