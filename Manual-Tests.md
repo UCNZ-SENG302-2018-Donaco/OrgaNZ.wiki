@@ -323,5 +323,7 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ] User should be able to drag a non-expired organ onto a potential recipient to trigger a transplant request.
 - [ ] User should not see any carousel if the organ is already transplanted or organ is expired.
 - [ ] Once the user has dragged the organ over, there should be a dialog confirmation box.
+- [ ] When manually expiring an organ (triple clicking on it) the line connecting it should turn black
+- [ ] All organs that are expired without being transplanted are not shown in the spiderweb
   
 
