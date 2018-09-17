@@ -53,6 +53,11 @@ Option 2 was chosen as it gave a better view of dates and allowed for old dates 
 ## Potential recipiants container
 ![potential-recipiants-touch-wireframe](/uploads/164f609bbd878da8612d962f5568b4a2/potential-recipiants-touch-wireframe.jpg)
 
+# Projection Wireframe 1: Sending off screen to project
+![Projection 1](/uploads/b2975928274b3e0909bc5c770345e53b/image.jpg)
+
+# Projection Wireframe 2: Specified area for projection when client view is being moved.
+![Projection 2](/uploads/a10a3ffd32a28f59ab040c59d7cdc328/image__1_.jpg)
 # New Touch UI prototype 1
 Clinician initially logged in
 ![New_Mockup_1](/uploads/9738777b10d0e39f55f3481e8a35e0d0/New_Mockup_1.png)
