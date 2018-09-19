@@ -325,5 +325,6 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ] Once the user has dragged the organ over, there should be a dialog confirmation box.
 - [ ] When manually expiring an organ (triple clicking on it) the line connecting it should turn black
 - [ ] All organs that are expired without being transplanted are not shown in the spiderweb
+- [ ] Ensure that organs and other elements on the spiderweb move aside when colliding. Should test both colliding the elements manually, and using the flinging action to collide them.
   
 
