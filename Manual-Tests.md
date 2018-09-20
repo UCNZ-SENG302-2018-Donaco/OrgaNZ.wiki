@@ -6,7 +6,7 @@
 | 15/8/18       | 19            |15/19   |tke29    |[Tom's Test Run Google Doc](https://docs.google.com/document/d/1UJSY_LdnAo5Lerqy0-Ne6AkWW7H4_z8Goyq1USJfulk/edit?usp=sharing)       
 |16/08/18       | 18 (3.1 - 3.8)            |17/18   |dca87    |  [Dylan Manual Test 16/08] (https://docs.google.com/document/d/1tVWljzO-ANNS8lk2kfwsUFA162LTsKql3A4d0Mx_aII/edit?usp=sharing)       |       |
 | 16/08/18  | All Sprint 6 AC's |6 Issues found        |tke29, ewi32| [Test run] (https://docs.google.com/document/d/1A4y2JNeg4nh_abpvcFZc5-MOZ3No31sSaHbwVt6nyd4/edit)     |
-|               |               |        |         |       |
+|20/9/18| All (30) | 15/30 |och26| [Manual test run 20 Sep](https://docs.google.com/document/d/1C3_G_z7-iYVpGBXUcqJ-NsfO_zJmgIQqIpIQBiyBUlE/edit?usp=sharing) |
 |               |               |        |         |       |
 |               |               |        |         |       |
 
