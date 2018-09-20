@@ -22,6 +22,8 @@
 
 ## 1) Client Profile
 
+*  **First, log in as a clinician and add things for medications, medical history, and procedures.**
+
 ### 1.1) Creating/Logging into a Client
 On the landing page, click on the button labeled "Sign up". Fill in the required text fields "First name","Last name" and "Date of Birth" ("Middle name" is optional). Select "Create".
 Log back out.
@@ -33,7 +35,7 @@ Click on the log in button and log into the account you have just created.
 - [ ] You can see, but can't edit the date of death details.
 
 ### 1.2) Donating organs
-Run AC1. Click on the "Register Organs" button on the left sidebar. You will now be redirected to register/deregister organs panel. To register an organ, select the checkbox so it shows a "tick" and the program will automatically register the organ that you selected. To deregister, un-tick the organs check box. The program will automatically deregister the organ that you un-ticked. Click apply changed after ticking boxes.
+Click on the "Donate organs" button on the left sidebar. You will now be redirected to register/deregister organs panel. To register an organ, select the checkbox so it shows a "tick" and the program will automatically register the organ that you selected. To deregister, un-tick the organs check box. The program will automatically deregister the organ that you un-ticked. Click Apply after ticking boxes.
 
 ##### Results
 - [ ] If you click off and back on this page, the previously checked boxes remain checked.
@@ -96,7 +98,8 @@ Clicking on the Filters button should bring down a range of various filters. Sli
 
 Clicking and choosing results from each combo-box/check-combo-box should also narrow the clients.
 
-Searching for clients should also show appropriate clients names
+Searching for clients should also show appropriate clients names.
+
 ##### Results
 - [ ] All Filtering should be executed and show a result within a reasonable time.
 - [ ] Criteria matching the filters are shown from each filter used.
@@ -105,21 +108,19 @@ Searching for clients should also show appropriate clients names
 Double clicking on a clients profile from the search clients page should open up their profile.
 Editing their details and saving them should act in the same way as for a client.
 
->  **Add things for medical history, medication etc.**
-
 ##### Results
 - [ ] The Date of death details **are editable**
 - [ ] Clients details can be edited and saved.
 - [ ] The client's name double clicked on shows that clients details.
 
-### 2.3) Creating Client Profiles
+### 2.4) Creating Client Profiles
 A client profile should be able to be created from when being logged in as a clinician. Valid details entered should create the profile.
 
 ##### Results
 - [ ] After creating the client, the client's profile is opened in a new window.
 - [ ] I am not logged out of the clinician profile.
 
-### 2.3) View/Edit Medications 
+### 2.5) View/Edit Medications 
 Open a Client and click Medications -> View Medications. Add Valium to clients medications by typing it in the search bar and clicking 'Add Medication'. API should suggest options.
 View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move Xanax to past medication.
 
