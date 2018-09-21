@@ -122,11 +122,11 @@ A client profile should be able to be created from when being logged in as a cli
 - [ ] I am not logged out of the clinician profile.
 
 ### 2.5) View/Edit Medications 
-Open a Client and click Medications -> View Medications. Add Valium to clients medications by typing it in the search bar and clicking 'Add Medication'. API should suggest options.
-View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move Xanax to past medication.
+Open a Client and click Medications -> View Medications.
+View Active ingredients in Valium. Add Xanax and view interactions. Move Xanax to past medications.
 
 ##### Results
-- [ ] Auto-complete should provide option for Valium and Xanax
+- [ ] Auto-complete should provide options
 - [ ] Medication should go into 'Current Medications' tab
 - [ ] Medication should say 'stated using:' followed by today's date
 - [ ] Active ingredients for Xanax should say Alprazolam
@@ -134,7 +134,6 @@ View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move
 - [ ] Interactions between Xanax and Valium should display large list
 - [ ] Once moved into Past Medications, medication should say 'stopped using: ' followed 
       by today's date.
-
 
 
 ### 2.6) Transplant Requests
@@ -211,12 +210,11 @@ An admin should be able to set allowed countries from the settings pags
 
 ##### Results
 - [ ] An administrator should be able to create an admin, with correct details filled in.
-- [ ] The Administrator should also be able to delete this administrator, unless it is the default admin
 
 
 
 ### 3.6) Viewing The Staff List Page
-When looking at the staff list page, all existing admins can be viewed. Trying to delete the default admin (Staff Id 0) should not be allowed.
+When looking at the staff list page, all existing clinicians can be viewed. Trying to delete the default clinician (Staff Id 0) should not be allowed.
 ##### Results
 - [ ] Both the default clinician and the newly created clinician should be shown in the table.
 - [ ] Double clicking on either clinician should bring up their details in the same window.
