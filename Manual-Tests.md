@@ -22,7 +22,7 @@
 
 ## 1) Client Profile
 
-*  **First, log in as a clinician and add things for medications, medical history, and procedures.**
+*  **First, log in as a clinician and add the medications Xanax and Valium, an illness to the medical history, and a procedure.**
 
 ### 1.1) Creating/Logging into a Client
 On the landing page, click on the button labeled "Sign up". Fill in the required text fields "First name","Last name" and "Date of Birth" ("Middle name" is optional). Select "Create".
@@ -111,6 +111,7 @@ Editing their details and saving them should act in the same way as for a client
 ##### Results
 - [ ] The Date of death details **are editable**
 - [ ] Clients details can be edited and saved.
+- [ ] A country and hospital can be set.
 - [ ] The client's name double clicked on shows that clients details.
 
 ### 2.4) Creating Client Profiles
@@ -136,7 +137,7 @@ View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move
 
 
 
-### 2.4) Transplant Requests
+### 2.6) Transplant Requests
 
 ##### Results
 - [ ] Clinicians can view the transplant requests
@@ -145,7 +146,7 @@ View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move
 - [ ] The clinician can also sort the table by alphabetical order in any column (e.g organs from a-z or z-a)
 
 
-### 2.5) Organs To Donate
+### 2.7) Organs To Donate
 
 ##### Results
 - [ ] The clinician is able to view the organs to donate table
@@ -153,13 +154,17 @@ View Active ingredients in Valium. Add Xanax and click 'View interactions'. Move
 - [ ] When double-clicking on a row, a new window should open up and display the viewed client
 - [ ] The clinician can also sort the table by alphabetical order in any column (e.g organs from a-z or z-a)
 
-### 2.6) History
+### 2.8) History
 All actions performed should be displayed in the history page.
 ##### Results
 - [ ] Every action performed in the prior tests should appear in this table.
 
-### 2.7) Procedures
-Ensure the test client has at least one completed but unresolved transplant procedure
+### 2.9)  Medical history
+
+- [ ] Add an illness, and mark it as chronic/not chronic and cured/not cured.
+
+### 2.10) Procedures
+Pre-requisite: Ensure the test client has at least one completed but unresolved transplant procedure
 - [ ] When viewing the procedures page, the expected procedures are shown
 - [ ] When no procedure is selected, the resolve transplant and delete buttons are disabled
 - [ ] When any entry is selected, the delete button is enabled
@@ -238,31 +243,14 @@ On the configuration page, an admin should be able to set which organs may be tr
 #### Results
 - [ ] The admin can view a hospitals organs program by navigating the configurations page and clicking on one of the hospitals under "Transplant Programs"
 - [ ] Transplant programs for multiple hospitals can be updated, and this is applied when the "Apply" button is clicked (check by reloading the page)
+- [ ] Double-clicking on a hospital should bring up its address and coordinates.
 
-### 3.91) Distance between Receiver and Donor
+### 3.10) Distance between Receiver and Donor
 On a deceased donating client, set a hospital. On a receiving client (with matching blood type and relevant age) set a different hospital.
 
 #### Results
 - [ ] Overview should show travel time from receiver to donor.
 - [ ] Travel time should be based on the speed of the helicopter.
-
-## Story 57 - Hospitals
-
-### Settings page
-
-Log in as an admin, and open the Settings page.
-
-You should see a list of hospitals, and be able to set transplant programs (by clicking Apply).
-
-Double-clicking on a hospital should bring up its address and coordinates.
-
-### Client profile
-
-Log in as a clincian, and open any client's profile.
-
-You should be able to change their hospital (by clicking Apply).
-
-
 
 
 ## 4) Touch screen
