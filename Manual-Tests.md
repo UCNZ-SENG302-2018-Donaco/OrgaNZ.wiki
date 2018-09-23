@@ -59,6 +59,7 @@ Click on the "Donate organs" button on the left sidebar. You will now be redirec
 
 ##### Results
 - [ ] Clients can view their past and pending procedures
+- [ ] Clients can click a button to view all details about a procedure
 - [ ] Clients cannot edit any information about their procedures
 
 ### 1.5) Action History
