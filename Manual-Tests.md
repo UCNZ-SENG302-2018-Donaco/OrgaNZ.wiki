@@ -25,7 +25,7 @@
 *  **First, log in as a clinician and add the medications Xanax and Valium, an illness to the medical history, and a procedure.**
 
 ### 1.1) Creating/Logging into a Client
-On the landing page, click on the button labeled "Sign up". Fill in the required text fields "First name","Last name" and "Date of Birth" ("Middle name" is optional). Select "Create".
+On the landing page, click on the button labelled "Sign up". Fill in the required text fields "First name","Last name" and "Date of Birth" ("Middle name" is optional). Select "Create".
 Log back out.
 Click on the log in button and log into the account you have just created. 
 
@@ -68,7 +68,7 @@ Visiting the action history should display all the actions you have previously p
 - [ ] All actions performed should be visible and informatively displayed in the action history table.
 
 ### 1.6) Image uploading
-Clicking on add photo from the view client page should allow you to upload a png photo. After clicking 'OK' on the dialog box, click the 'Delete' button to delete the image.
+Clicking on add photo from the view client page should allow you to upload a png photo. After clicking 'OK' on the dialogue box, click the 'Delete' button to delete the image.
 ##### Results
 - [ ] The image ratio is preserved
 - [ ] The image displays straight after uploading it
@@ -190,7 +190,7 @@ Pre-requisite: Ensure the test client has at least one completed but unresolved 
 
 
 ### 3.3) Updating Settings (Changing Allowed Countries)
-An admin should be able to set allowed countries from the settings pags
+An admin should be able to set allowed countries from the settings page
 
 ##### Results
 - [ ] The default allowed country should be set to NZ
@@ -253,7 +253,7 @@ On a deceased donating client, set a hospital. On a receiving client (with match
 
 ## 4) Touch screen
 All these tests must be performed on a Windows touch screen. Some require multiple users and a touch screen that has support for at least four concurrent inputs.
-These critera are designed around a large screen multi user touch interface, but can be tested using a smaller interface.
+These criteria are designed around a large screen multi user touch interface, but can be tested using a smaller interface.
 
 ### 4.1) Basic input
 A user must be able to make basic inputs by tapping that have the same result as a mouse.
@@ -300,16 +300,17 @@ As a user, we want a reliable and expected experience, including things like res
 
 ### 4.7) Spiderweb
 - [ ] When tapping on a receiver profile, their details are then displayed in a new window.
-- [ ] Deceased donor should be centered in the middle of the spiderweb and be immovable.
+- [ ] Deceased donor should be centred in the middle of the spiderweb and be immovable.
 - [ ] Overview of Deceased donor's details should be shown including age and current hospital.
 - [ ] When tapping on the deceased donor, it will open their profile.
-- [ ] All of donor's organs are shown on the spiderweb with colored lines connecting them to the deceased donor's information.
-- [ ] Lines should be colored from red to green based on the time left on the organ till expiry.
+- [ ] All of donor's organs are shown on the spiderweb with coloured lines connecting them to the deceased donor's information.
+- [ ] All of donor's organs are shown on the spiderweb with coloured lines connecting them to the potential recipients information, if and only if the potential recipients are visible.
+- [ ] Lines should be coloured from red to green based on the time left on the organ till expiry.
 - [ ] Organs should also have appropriate text stating how long is left until the organ has till expiry.
 - [ ] When a organ is clicked on, a carousel should appear showing a collection of available donors
 - [ ] User should be able to drag a non-expired organ onto a potential recipient to trigger a transplant request.
 - [ ] User should not see any carousel if the organ is already transplanted or organ is expired.
-- [ ] Once the user has dragged the organ over, there should be a dialog confirmation box.
+- [ ] Once the user has dragged the organ over, there should be a dialogue confirmation box.
 - [ ] When manually expiring an organ (triple clicking on it) the line connecting it should turn black
 - [ ] All organs that are expired without being transplanted are not shown in the spiderweb
 - [ ] Ensure that organs and other elements on the spiderweb move aside when colliding. Should test both colliding the elements manually, and using the flinging action to collide them.
