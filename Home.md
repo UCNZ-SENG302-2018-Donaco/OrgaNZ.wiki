@@ -22,9 +22,9 @@
 
 ### Timetable
 
-[[Section in team info|Team info#meetingsco-locating-semester-2]]
+The best way to see our timetable is on the [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), but other options include: 
 
-[Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+[[Section in team info|Team info#meetingsco-locating-semester-2]]
 
 [Google Sheet](https://docs.google.com/spreadsheets/d/1fopgWWTuJx-vsMpt9gJvJ_Ptj8Q8AG58wkNqw7zSaxY/edit#gid=0)
 
