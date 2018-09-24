@@ -320,11 +320,17 @@ As a user, we want a reliable and expected experience, including things like res
 
 ## 5) General Navigation
 ### 5.1) Desktop Application
+Staff members and Clients should have the most intuitive navigational system for their requirements from the program. The navigation should be easy to learn and help the user figure out what they want to do.
+##### Results
+
 - [ ] When logging in as a clinician or admin, a generic menubar with file, edit, etc. will be displayed for the navigation.
 - [ ] When logging in as a client, a hamburger should be shown which is used to pages to navigate to
 - [ ] When the hamburger is open, when clicking anywhere on the page, the hamburgers drawer is closed.
 
 ### 5.1) Touch Application
+The touch navigation should have the same functionality in comparison to the desktop version. It should make sense in comparison to other touch UIs yet feel unique to the program itself. It should also be as smooth as possible for the users. 
+##### Results
+
 - [ ] When loading the touch application, both the clinician and admin will have a hamburger loaded rather than a menubar.
 - [ ] All of the buttons on the drawer menu will redirect the clinician/admin to the appropriate pages
 - [ ] When entering the spiderweb from the hamburger drawer, the drawer will close.
