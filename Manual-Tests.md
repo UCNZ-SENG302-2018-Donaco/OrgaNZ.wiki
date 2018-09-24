@@ -326,3 +326,6 @@ As a user, we want a reliable and expected experience, including things like res
 
 ### 5.1) Touch Application
 - [ ] When loading the touch application, both the clinician and admin will have a hamburger loaded rather than a menubar.
+- [ ] All of the buttons on the drawer menu will redirect the clinician/admin to the appropriate pages
+- [ ] When entering the spiderweb from the hamburger drawer, the drawer will close.
+
