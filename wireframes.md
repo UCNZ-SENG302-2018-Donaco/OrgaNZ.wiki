@@ -76,6 +76,6 @@ Clinician initially logged in
 Clinician viewing a client
 ![New_Mockup_2_2](/uploads/908b94ee1c7069d2412bd9e282f04ef8/New_Mockup_2_2.png)
 
-#Dashboard Prototype
+# Dashboard Prototype
 ![Mockup](/uploads/d812d3a08c3807b6ebad90f301b3dbbc/image.jpg)
 ![iCloud Example](/uploads/5d87467a78cdb580960a2a9043af9c4d/Screen_Shot_2018-09-24_at_3.51.39_PM.png)
