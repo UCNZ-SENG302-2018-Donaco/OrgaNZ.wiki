@@ -317,3 +317,12 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ] Ensure that organs and other elements on the spiderweb move aside when colliding. Should test both colliding the elements manually, and using the flinging action to collide them.
   
 
+
+## 5) General Navigation
+### 5.1) Desktop Application
+- [ ] When logging in as a clinician or admin, a generic menubar with file, edit, etc. will be displayed for the navigation.
+- [ ] When logging in as a client, a hamburger should be shown which is used to pages to navigate to
+- [ ] When the hamburger is open, when clicking anywhere on the page, the hamburgers drawer is closed.
+
+### 5.1) Touch Application
+- [ ] When loading the touch application, both the clinician and admin will have a hamburger loaded rather than a menubar.
