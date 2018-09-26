@@ -344,3 +344,9 @@ The touch navigation should have the same functionality in comparison to the des
 - [ ] When entering the spiderweb from the hamburger drawer, the drawer will close.
 - [ ] The user should be able to project a pane to other monitors.
 
+### 5.2) Project 
+A user should be able to project their current screen onto an exterior display by clicking the project button. The projection should be identical to the original, and appear correctly scaled for the screen.
+- [ ] Clinician should navigate to screen that they want duplicated and plug in their external display
+- [ ] Clinician should see the display button on this screen
+- [ ] Once this button has been pressed, it should show on the button that it has been activated.
+
