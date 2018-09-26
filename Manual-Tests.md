@@ -322,7 +322,8 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ]  Pressing on the projection icon on a pane should result in this pane being projected on a second monitor.
 - [ ] If more than one window is open and a projection is already happening, when clicking the projection button on another pane, the projection should be replaced by this one, and the glow effect should only be on the projecting pane.
 - [ ] Tapping on a glowing projection should result in the projection stopping as well as the glow
-- [ ] The projection should cover the entire monitor it is projecting to 
+- [ ] The projection should cover the entire monitor it is projecting to.
+- [ ] When navigating between pages the projection should also update to the currently viewed page (except for the spiderweb).
 
 
 ## 5) General Navigation
