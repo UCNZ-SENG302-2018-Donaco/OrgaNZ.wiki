@@ -85,6 +85,7 @@ Staff Id = 0
 password = clinician
 ```
 
+
 Update the middle name to "test" and apply these changes
 UNDO the action.
 REDO the action 
@@ -164,7 +165,7 @@ All actions performed should be displayed in the history page.
 - [ ] Add an illness, and mark it as chronic/not chronic and cured/not cured.
 
 ### 2.10) Procedures
-Pre-requisite: Ensure the test client has at least one completed but unresolved transplant procedure
+Prerequisite: Ensure the test client has at least one completed but unresolved transplant procedure
 - [ ] When viewing the procedures page, the expected procedures are shown
 - [ ] When no procedure is selected, the resolve transplant and delete buttons are disabled
 - [ ] When any entry is selected, the delete button is enabled
@@ -260,8 +261,9 @@ These criteria are designed around a large screen multi user touch interface, bu
 A user must be able to make basic inputs by tapping that have the same result as a mouse.
 ##### Results
 - [ ] After starting the touch screen application, I can click the buttons and move to the Client login page
-- [ ] I can tap on a Client and then the login button and am logged in to the view client page
-- [ ] I am able to use the simple single option select dropdowns
+- [ ] After successfully logging in, the Dashboard is displayed showing the clinician useful information such as a Pie chart and recently deceased donors.
+- [ ] I can select a deceased donor and am shown the view client page.
+- [ ] I am able to use the simple single option select drop-downs.
 
 ### 4.2) On-screen keyboard
 A user must be able to input into text fields using an on-screen keyboard.
