@@ -317,7 +317,12 @@ As a user, we want a reliable and expected experience, including things like res
 - [ ] When manually expiring an organ (triple clicking on it) the line connecting it should turn black
 - [ ] All organs that are expired without being transplanted are not shown in the spiderweb
 - [ ] Ensure that organs and other elements on the spiderweb move aside when colliding. Should test both colliding the elements manually, and using the flinging action to collide them.
-  
+
+### 4.8) Projection
+- [ ]  Pressing on the projection icon on a pane should result in this pane being projected on a second monitor.
+- [ ] If more than one window is open and a projection is already happening, when clicking the projection button on another pane, the projection should be replaced by this one, and the glow effect should only be on the projecting pane.
+- [ ] Tapping on a glowing projection should result in the projection stopping as well as the glow
+- [ ] The projection should cover the entire monitor it is projecting to 
 
 
 ## 5) General Navigation
@@ -337,3 +342,4 @@ The touch navigation should have the same functionality in comparison to the des
 - [ ] All of the buttons on the drawer menu will redirect the clinician/admin to the appropriate pages
 - [ ] When entering the spiderweb from the hamburger drawer, the drawer will close.
 - [ ] The user should be able to project a pane to other monitors.
+
