@@ -334,4 +334,4 @@ The touch navigation should have the same functionality in comparison to the des
 - [ ] When loading the touch application, both the clinician and admin will have a hamburger loaded rather than a menubar.
 - [ ] All of the buttons on the drawer menu will redirect the clinician/admin to the appropriate pages
 - [ ] When entering the spiderweb from the hamburger drawer, the drawer will close.
-
+- [ ] The user should be able to project a pane to other monitors.
