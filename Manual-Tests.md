@@ -349,4 +349,5 @@ A user should be able to project their current screen onto an exterior display b
 - [ ] Clinician should navigate to screen that they want duplicated and plug in their external display
 - [ ] Clinician should see the display button on this screen
 - [ ] Once this button has been pressed, it should show on the button that it has been activated.
+- [ ] Projection should be closed when active button is selected again.
 
