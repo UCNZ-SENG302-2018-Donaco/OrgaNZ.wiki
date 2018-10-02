@@ -24,7 +24,7 @@
 
 ### Timetable
 
-The best way to see our timetable is on the [Google Calendar](https://calendar.google.com/calendar?cid=cGI5anJybnFvYXZxMDdkdnNvdmE2ZnBmNm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), but other options include: 
+The best way to see our timetable is on the [Google Calendar](https://calendar.google.com/calendar?cid=cHMxdDYxczVjOG84NWgzMHJvbXJwNTFhYzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), but other options include: 
 
 [[Section in team info|Team info#meetingsco-locating-semester-2]]
 
